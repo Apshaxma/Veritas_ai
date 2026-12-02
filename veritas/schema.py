@@ -45,6 +45,10 @@ def plan(r: Request) -> Plan:
     questions = [r.question]
     if len(parts) == 2 and all(len(p.strip(" ?.")) >= 3 for p in parts):
         questions = [p.strip(" ?.") for p in parts]
+    # Keep the measured attribute on both sides of "compare X for A and B".
+    shared = re.fullmatch(r"compare (.+?) for (.+?)", questions[0], re.IGNORECASE)
+    if len(questions) == 2 and shared:
+        questions[1] = f"{shared[1]} for {questions[1]}"[:400]
     return Plan(
         objective=r.question,
         scope=r.scope,

@@ -49,6 +49,7 @@ def extract(sources, questions):
         topic = terms(q)
         if not topic:
             continue
+        candidates = []
         for s in sources:
             if s["duplicate_of"]:
                 continue
@@ -68,7 +69,7 @@ def extract(sources, questions):
                 ):
                     continue
                 start = s["content"].find(excerpt, m.start())
-                out.append(
+                candidates.append(
                     dict(
                         id="E" + digest(q + s["key"] + str(start))[:14],
                         source=s["key"],
@@ -87,8 +88,12 @@ def extract(sources, questions):
                         verification="exact capture",
                     )
                 )
-                if len(out) >= 32:
-                    return out
+        # Prefer full lexical matches when available, keeping the prior
+        # threshold as a fallback for a paraphrased or incomplete record.
+        full = [e for e in candidates if set(e["entities"]) == topic]
+        out.extend((full or candidates)[: 32 - len(out)])
+        if len(out) == 32:
+            break
     return out
 
 
