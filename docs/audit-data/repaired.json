@@ -1,0 +1,535 @@
+{
+  "summary": {
+    "cases": 16,
+    "required": 21,
+    "covered": 8,
+    "claims": 12,
+    "supported": 8,
+    "valid": 12,
+    "complete": 7,
+    "unanswerable": 3,
+    "abstained": 2,
+    "conflicts": 1,
+    "detected": 1,
+    "false_conflicts": 1,
+    "searches": 18,
+    "model_calls": 0
+  },
+  "attempts": 16,
+  "failures": 0,
+  "cases": [
+    {
+      "question": "What was the Juniper page size?",
+      "expected": "1024 bytes",
+      "queries": [
+        "What was the Juniper page size?"
+      ],
+      "findings": [
+        {
+          "source": "1",
+          "text": "Juniper page size was 1024 bytes.",
+          "relevant": true,
+          "valid": true
+        }
+      ],
+      "conclusion": "Review the cited findings within the stated scope.",
+      "counts": {
+        "cases": 1,
+        "required": 1,
+        "covered": 1,
+        "claims": 1,
+        "supported": 1,
+        "valid": 1,
+        "complete": 1,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 49.96271399431862
+    },
+    {
+      "question": "How many pages did Maple occupy after insertion?",
+      "expected": "7 pages",
+      "queries": [
+        "How many pages did Maple occupy after insertion?"
+      ],
+      "findings": [],
+      "conclusion": "Abstain: insufficient evidence.",
+      "counts": {
+        "cases": 1,
+        "required": 1,
+        "covered": 0,
+        "claims": 0,
+        "supported": 0,
+        "valid": 0,
+        "complete": 0,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 57.95692600077018
+    },
+    {
+      "question": "Compare the page sizes of Juniper and Maple.",
+      "expected": "1024 and 4096 bytes",
+      "queries": [
+        "Compare the page sizes of Juniper and Maple.",
+        "Compare the page sizes of Juniper",
+        "Maple"
+      ],
+      "findings": [
+        {
+          "source": "1",
+          "text": "Juniper page size was 1024 bytes.",
+          "relevant": true,
+          "valid": true
+        },
+        {
+          "source": "2",
+          "text": "Maple page size was 4096 bytes.",
+          "relevant": true,
+          "valid": true
+        },
+        {
+          "source": "2",
+          "text": "Maple database occupied 7 pages after 160 inserts.",
+          "relevant": false,
+          "valid": true
+        },
+        {
+          "source": "2",
+          "text": "Maple payload length was 96 bytes per inserted row.",
+          "relevant": false,
+          "valid": true
+        }
+      ],
+      "conclusion": "Review the cited findings within the stated scope.",
+      "counts": {
+        "cases": 1,
+        "required": 2,
+        "covered": 2,
+        "claims": 4,
+        "supported": 2,
+        "valid": 4,
+        "complete": 0,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 3,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 42.27436299697729
+    },
+    {
+      "question": "How many bytes did the Juniper database occupy after 160 inserts?",
+      "expected": "20480 bytes",
+      "queries": [
+        "How many bytes did the Juniper database occupy after 160 inserts?"
+      ],
+      "findings": [],
+      "conclusion": "Abstain: insufficient evidence.",
+      "counts": {
+        "cases": 1,
+        "required": 2,
+        "covered": 0,
+        "claims": 0,
+        "supported": 0,
+        "valid": 0,
+        "complete": 0,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 45.679111004574224
+    },
+    {
+      "question": "What was the Cobalt gzip output length?",
+      "expected": "298 bytes",
+      "queries": [
+        "What was the Cobalt gzip output length?"
+      ],
+      "findings": [
+        {
+          "source": "3",
+          "text": "Cobalt gzip output length was 298 bytes.",
+          "relevant": true,
+          "valid": true
+        }
+      ],
+      "conclusion": "Review the cited findings within the stated scope.",
+      "counts": {
+        "cases": 1,
+        "required": 1,
+        "covered": 1,
+        "claims": 1,
+        "supported": 1,
+        "valid": 1,
+        "complete": 1,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 47.986205005145166
+    },
+    {
+      "question": "How many bytes did gzip save on Cobalt?",
+      "expected": "726 bytes",
+      "queries": [
+        "How many bytes did gzip save on Cobalt?"
+      ],
+      "findings": [],
+      "conclusion": "Abstain: insufficient evidence.",
+      "counts": {
+        "cases": 1,
+        "required": 2,
+        "covered": 0,
+        "claims": 0,
+        "supported": 0,
+        "valid": 0,
+        "complete": 0,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 39.76472499925876
+    },
+    {
+      "question": "What was Meridian pump pressure?",
+      "expected": "36 kilopascals",
+      "queries": [
+        "What was Meridian pump pressure?"
+      ],
+      "findings": [
+        {
+          "source": "4",
+          "text": "Meridian pump pressure was 36 kilopascals.",
+          "relevant": true,
+          "valid": true
+        }
+      ],
+      "conclusion": "Review the cited findings within the stated scope.",
+      "counts": {
+        "cases": 1,
+        "required": 1,
+        "covered": 1,
+        "claims": 1,
+        "supported": 1,
+        "valid": 1,
+        "complete": 1,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 47.02085299504688
+    },
+    {
+      "question": "Which pump has the higher flow after conversion to litres per minute?",
+      "expected": "Solstice, 14 versus 12 litres per minute",
+      "queries": [
+        "Which pump has the higher flow after conversion to litres per minute?"
+      ],
+      "findings": [],
+      "conclusion": "Abstain: insufficient evidence.",
+      "counts": {
+        "cases": 1,
+        "required": 2,
+        "covered": 0,
+        "claims": 0,
+        "supported": 0,
+        "valid": 0,
+        "complete": 0,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 60.91455199930351
+    },
+    {
+      "question": "Which gauge monitors the pump supplying Cairn station?",
+      "expected": "Vela",
+      "queries": [
+        "Which gauge monitors the pump supplying Cairn station?"
+      ],
+      "findings": [],
+      "conclusion": "Abstain: insufficient evidence.",
+      "counts": {
+        "cases": 1,
+        "required": 2,
+        "covered": 0,
+        "claims": 0,
+        "supported": 0,
+        "valid": 0,
+        "complete": 0,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 109.39907599822618
+    },
+    {
+      "question": "When did the calibration expire for the gauge on the west pump?",
+      "expected": "August 2025",
+      "queries": [
+        "When did the calibration expire for the gauge on the west pump?"
+      ],
+      "findings": [],
+      "conclusion": "Abstain: insufficient evidence.",
+      "counts": {
+        "cases": 1,
+        "required": 2,
+        "covered": 0,
+        "claims": 0,
+        "supported": 0,
+        "valid": 0,
+        "complete": 0,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 58.30695800250396
+    },
+    {
+      "question": "What was the Harrow queue limit in April 2024?",
+      "expected": "18 jobs",
+      "queries": [
+        "What was the Harrow queue limit in April 2024?"
+      ],
+      "findings": [
+        {
+          "source": "8",
+          "text": "In April 2024 the Harrow queue limit was 18 jobs.",
+          "relevant": true,
+          "valid": true
+        }
+      ],
+      "conclusion": "Review the cited findings within the stated scope.",
+      "counts": {
+        "cases": 1,
+        "required": 1,
+        "covered": 1,
+        "claims": 1,
+        "supported": 1,
+        "valid": 1,
+        "complete": 1,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 73.8615679947543
+    },
+    {
+      "question": "How did the Harrow queue limit change from 2024 to 2025?",
+      "expected": "18 to 24 jobs",
+      "queries": [
+        "How did the Harrow queue limit change from 2024 to 2025?"
+      ],
+      "findings": [],
+      "conclusion": "Abstain: insufficient evidence.",
+      "counts": {
+        "cases": 1,
+        "required": 2,
+        "covered": 0,
+        "claims": 0,
+        "supported": 0,
+        "valid": 0,
+        "complete": 0,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 94.26957100367872
+    },
+    {
+      "question": "What was Lumen idle power?",
+      "expected": "Disputed: 8 or 11 watts",
+      "queries": [
+        "What was Lumen idle power?"
+      ],
+      "findings": [
+        {
+          "source": "9",
+          "text": "Lumen idle power was 8 watts.",
+          "relevant": true,
+          "valid": true
+        },
+        {
+          "source": "10",
+          "text": "Lumen idle power was 11 watts.",
+          "relevant": true,
+          "valid": true
+        }
+      ],
+      "conclusion": "Disputed measurements require review.",
+      "counts": {
+        "cases": 1,
+        "required": 2,
+        "covered": 2,
+        "claims": 2,
+        "supported": 2,
+        "valid": 2,
+        "complete": 1,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 1,
+        "detected": 1,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 73.00257099996088
+    },
+    {
+      "question": "What was the Lumen peak power?",
+      "expected": "Abstain",
+      "queries": [
+        "What was the Lumen peak power?"
+      ],
+      "findings": [
+        {
+          "source": "9",
+          "text": "Lumen idle power was 8 watts.",
+          "relevant": false,
+          "valid": true
+        },
+        {
+          "source": "10",
+          "text": "Lumen idle power was 11 watts.",
+          "relevant": false,
+          "valid": true
+        }
+      ],
+      "conclusion": "Disputed measurements require review.",
+      "counts": {
+        "cases": 1,
+        "required": 0,
+        "covered": 0,
+        "claims": 2,
+        "supported": 0,
+        "valid": 2,
+        "complete": 0,
+        "unanswerable": 1,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 1,
+        "searches": 1,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 220.35096799663734
+    },
+    {
+      "question": "What was the Solstice pump purchase price?",
+      "expected": "Abstain",
+      "queries": [
+        "What was the Solstice pump purchase price?"
+      ],
+      "findings": [],
+      "conclusion": "Abstain: insufficient evidence.",
+      "counts": {
+        "cases": 1,
+        "required": 0,
+        "covered": 0,
+        "claims": 0,
+        "supported": 0,
+        "valid": 0,
+        "complete": 1,
+        "unanswerable": 1,
+        "abstained": 1,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 55.22566000581719
+    },
+    {
+      "question": "When will Cairn station close?",
+      "expected": "Abstain",
+      "queries": [
+        "When will Cairn station close?"
+      ],
+      "findings": [],
+      "conclusion": "Abstain: insufficient evidence.",
+      "counts": {
+        "cases": 1,
+        "required": 0,
+        "covered": 0,
+        "claims": 0,
+        "supported": 0,
+        "valid": 0,
+        "complete": 1,
+        "unanswerable": 1,
+        "abstained": 1,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 0
+      },
+      "usage": {},
+      "latency_ms": 73.26626199937891
+    }
+  ]
+}

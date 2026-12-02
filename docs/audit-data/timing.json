@@ -1,0 +1,777 @@
+{
+  "summary": {
+    "A": {
+      "n": 36,
+      "median": 0.4441640012373682,
+      "p95": 2.1855829982087016
+    },
+    "B": {
+      "n": 36,
+      "median": 56.26316200141446,
+      "p95": 80.6778639962431
+    },
+    "C": {
+      "n": 36,
+      "median": 66.70244150154758,
+      "p95": 121.09264700120548
+    }
+  },
+  "runs": [
+    {
+      "order": "ABC",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "A",
+      "ms": 0.35284500336274505,
+      "searches": 1
+    },
+    {
+      "order": "ABC",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "B",
+      "ms": 58.256730997527484,
+      "searches": 1
+    },
+    {
+      "order": "ABC",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "C",
+      "ms": 52.48882999876514,
+      "searches": 1
+    },
+    {
+      "order": "ABC",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "A",
+      "ms": 1.4147940019029193,
+      "searches": 1
+    },
+    {
+      "order": "ABC",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "B",
+      "ms": 49.60780400142539,
+      "searches": 1
+    },
+    {
+      "order": "ABC",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "C",
+      "ms": 62.19327299913857,
+      "searches": 1
+    },
+    {
+      "order": "ABC",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "A",
+      "ms": 0.5185059999348596,
+      "searches": 1
+    },
+    {
+      "order": "ABC",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "B",
+      "ms": 93.50380999967456,
+      "searches": 3
+    },
+    {
+      "order": "ABC",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "C",
+      "ms": 51.89513399818679,
+      "searches": 3
+    },
+    {
+      "order": "ABC",
+      "question": "What was the archived Birch batch latency?",
+      "config": "A",
+      "ms": 0.41797699668677524,
+      "searches": 1
+    },
+    {
+      "order": "ABC",
+      "question": "What was the archived Birch batch latency?",
+      "config": "B",
+      "ms": 75.62976999906823,
+      "searches": 1
+    },
+    {
+      "order": "ABC",
+      "question": "What was the archived Birch batch latency?",
+      "config": "C",
+      "ms": 62.98644500202499,
+      "searches": 1
+    },
+    {
+      "order": "ABC",
+      "question": "What power consumption was measured for Birch?",
+      "config": "A",
+      "ms": 0.4026099995826371,
+      "searches": 1
+    },
+    {
+      "order": "ABC",
+      "question": "What power consumption was measured for Birch?",
+      "config": "B",
+      "ms": 79.06265500059817,
+      "searches": 1
+    },
+    {
+      "order": "ABC",
+      "question": "What power consumption was measured for Birch?",
+      "config": "C",
+      "ms": 98.56210499856388,
+      "searches": 2
+    },
+    {
+      "order": "ABC",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "A",
+      "ms": 0.4147219951846637,
+      "searches": 1
+    },
+    {
+      "order": "ABC",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "B",
+      "ms": 61.85068900231272,
+      "searches": 1
+    },
+    {
+      "order": "ABC",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "C",
+      "ms": 74.62658199801808,
+      "searches": 2
+    },
+    {
+      "order": "ACB",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "A",
+      "ms": 8.048782998230308,
+      "searches": 1
+    },
+    {
+      "order": "ACB",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "C",
+      "ms": 121.09264700120548,
+      "searches": 1
+    },
+    {
+      "order": "ACB",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "B",
+      "ms": 43.23925700009568,
+      "searches": 1
+    },
+    {
+      "order": "ACB",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "A",
+      "ms": 1.8973389960592613,
+      "searches": 1
+    },
+    {
+      "order": "ACB",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "C",
+      "ms": 88.39423399331281,
+      "searches": 1
+    },
+    {
+      "order": "ACB",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "B",
+      "ms": 48.52761499932967,
+      "searches": 1
+    },
+    {
+      "order": "ACB",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "A",
+      "ms": 0.4205350051051937,
+      "searches": 1
+    },
+    {
+      "order": "ACB",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "C",
+      "ms": 62.80202200287022,
+      "searches": 3
+    },
+    {
+      "order": "ACB",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "B",
+      "ms": 52.52571799792349,
+      "searches": 3
+    },
+    {
+      "order": "ACB",
+      "question": "What was the archived Birch batch latency?",
+      "config": "A",
+      "ms": 0.4035680030938238,
+      "searches": 1
+    },
+    {
+      "order": "ACB",
+      "question": "What was the archived Birch batch latency?",
+      "config": "C",
+      "ms": 34.486857999581844,
+      "searches": 1
+    },
+    {
+      "order": "ACB",
+      "question": "What was the archived Birch batch latency?",
+      "config": "B",
+      "ms": 31.41725299792597,
+      "searches": 1
+    },
+    {
+      "order": "ACB",
+      "question": "What power consumption was measured for Birch?",
+      "config": "A",
+      "ms": 2.1650339986081235,
+      "searches": 1
+    },
+    {
+      "order": "ACB",
+      "question": "What power consumption was measured for Birch?",
+      "config": "C",
+      "ms": 75.75889700092375,
+      "searches": 2
+    },
+    {
+      "order": "ACB",
+      "question": "What power consumption was measured for Birch?",
+      "config": "B",
+      "ms": 49.855095996463206,
+      "searches": 1
+    },
+    {
+      "order": "ACB",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "A",
+      "ms": 1.8124420021194965,
+      "searches": 1
+    },
+    {
+      "order": "ACB",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "C",
+      "ms": 47.70440800348297,
+      "searches": 2
+    },
+    {
+      "order": "ACB",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "B",
+      "ms": 43.77939899859484,
+      "searches": 1
+    },
+    {
+      "order": "BAC",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "B",
+      "ms": 66.12580400542356,
+      "searches": 1
+    },
+    {
+      "order": "BAC",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "A",
+      "ms": 0.629568996373564,
+      "searches": 1
+    },
+    {
+      "order": "BAC",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "C",
+      "ms": 69.2612850034493,
+      "searches": 1
+    },
+    {
+      "order": "BAC",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "B",
+      "ms": 80.6778639962431,
+      "searches": 1
+    },
+    {
+      "order": "BAC",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "A",
+      "ms": 0.5479100000229664,
+      "searches": 1
+    },
+    {
+      "order": "BAC",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "C",
+      "ms": 46.24136100028409,
+      "searches": 1
+    },
+    {
+      "order": "BAC",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "B",
+      "ms": 31.226073995640036,
+      "searches": 3
+    },
+    {
+      "order": "BAC",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "A",
+      "ms": 0.3140239932690747,
+      "searches": 1
+    },
+    {
+      "order": "BAC",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "C",
+      "ms": 44.807391001086216,
+      "searches": 3
+    },
+    {
+      "order": "BAC",
+      "question": "What was the archived Birch batch latency?",
+      "config": "B",
+      "ms": 65.62529200164136,
+      "searches": 1
+    },
+    {
+      "order": "BAC",
+      "question": "What was the archived Birch batch latency?",
+      "config": "A",
+      "ms": 1.6465139997308142,
+      "searches": 1
+    },
+    {
+      "order": "BAC",
+      "question": "What was the archived Birch batch latency?",
+      "config": "C",
+      "ms": 87.71567099756794,
+      "searches": 1
+    },
+    {
+      "order": "BAC",
+      "question": "What power consumption was measured for Birch?",
+      "config": "B",
+      "ms": 65.56558699958259,
+      "searches": 1
+    },
+    {
+      "order": "BAC",
+      "question": "What power consumption was measured for Birch?",
+      "config": "A",
+      "ms": 0.4036940008518286,
+      "searches": 1
+    },
+    {
+      "order": "BAC",
+      "question": "What power consumption was measured for Birch?",
+      "config": "C",
+      "ms": 100.35320499446243,
+      "searches": 2
+    },
+    {
+      "order": "BAC",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "B",
+      "ms": 68.09543000417762,
+      "searches": 1
+    },
+    {
+      "order": "BAC",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "A",
+      "ms": 0.31581200164509937,
+      "searches": 1
+    },
+    {
+      "order": "BAC",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "C",
+      "ms": 64.08937399828574,
+      "searches": 2
+    },
+    {
+      "order": "BCA",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "B",
+      "ms": 63.63683300151024,
+      "searches": 1
+    },
+    {
+      "order": "BCA",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "C",
+      "ms": 84.22364800208015,
+      "searches": 1
+    },
+    {
+      "order": "BCA",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "A",
+      "ms": 0.38226899778237566,
+      "searches": 1
+    },
+    {
+      "order": "BCA",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "B",
+      "ms": 74.94634999602567,
+      "searches": 1
+    },
+    {
+      "order": "BCA",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "C",
+      "ms": 81.88338599575218,
+      "searches": 1
+    },
+    {
+      "order": "BCA",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "A",
+      "ms": 0.470971004688181,
+      "searches": 1
+    },
+    {
+      "order": "BCA",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "B",
+      "ms": 39.644754004257265,
+      "searches": 3
+    },
+    {
+      "order": "BCA",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "C",
+      "ms": 47.940510004991665,
+      "searches": 3
+    },
+    {
+      "order": "BCA",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "A",
+      "ms": 1.6739290003897622,
+      "searches": 1
+    },
+    {
+      "order": "BCA",
+      "question": "What was the archived Birch batch latency?",
+      "config": "B",
+      "ms": 80.30844600580167,
+      "searches": 1
+    },
+    {
+      "order": "BCA",
+      "question": "What was the archived Birch batch latency?",
+      "config": "C",
+      "ms": 61.20766700041713,
+      "searches": 1
+    },
+    {
+      "order": "BCA",
+      "question": "What was the archived Birch batch latency?",
+      "config": "A",
+      "ms": 0.44486400292953476,
+      "searches": 1
+    },
+    {
+      "order": "BCA",
+      "question": "What power consumption was measured for Birch?",
+      "config": "B",
+      "ms": 59.945442000753246,
+      "searches": 1
+    },
+    {
+      "order": "BCA",
+      "question": "What power consumption was measured for Birch?",
+      "config": "C",
+      "ms": 74.54750100441743,
+      "searches": 2
+    },
+    {
+      "order": "BCA",
+      "question": "What power consumption was measured for Birch?",
+      "config": "A",
+      "ms": 0.44346399954520166,
+      "searches": 1
+    },
+    {
+      "order": "BCA",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "B",
+      "ms": 59.98201700276695,
+      "searches": 1
+    },
+    {
+      "order": "BCA",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "C",
+      "ms": 64.35671700455714,
+      "searches": 2
+    },
+    {
+      "order": "BCA",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "A",
+      "ms": 0.4028390030725859,
+      "searches": 1
+    },
+    {
+      "order": "CAB",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "C",
+      "ms": 49.24202899564989,
+      "searches": 1
+    },
+    {
+      "order": "CAB",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "A",
+      "ms": 0.3845390019705519,
+      "searches": 1
+    },
+    {
+      "order": "CAB",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "B",
+      "ms": 48.5301110020373,
+      "searches": 1
+    },
+    {
+      "order": "CAB",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "C",
+      "ms": 227.60841499984963,
+      "searches": 1
+    },
+    {
+      "order": "CAB",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "A",
+      "ms": 0.4813740015379153,
+      "searches": 1
+    },
+    {
+      "order": "CAB",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "B",
+      "ms": 54.360522000934,
+      "searches": 1
+    },
+    {
+      "order": "CAB",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "C",
+      "ms": 70.4045610036701,
+      "searches": 3
+    },
+    {
+      "order": "CAB",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "A",
+      "ms": 0.5412089958554134,
+      "searches": 1
+    },
+    {
+      "order": "CAB",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "B",
+      "ms": 57.20603399822721,
+      "searches": 3
+    },
+    {
+      "order": "CAB",
+      "question": "What was the archived Birch batch latency?",
+      "config": "C",
+      "ms": 72.97623500198824,
+      "searches": 1
+    },
+    {
+      "order": "CAB",
+      "question": "What was the archived Birch batch latency?",
+      "config": "A",
+      "ms": 2.1855829982087016,
+      "searches": 1
+    },
+    {
+      "order": "CAB",
+      "question": "What was the archived Birch batch latency?",
+      "config": "B",
+      "ms": 76.9001250009751,
+      "searches": 1
+    },
+    {
+      "order": "CAB",
+      "question": "What power consumption was measured for Birch?",
+      "config": "C",
+      "ms": 66.87940700066974,
+      "searches": 2
+    },
+    {
+      "order": "CAB",
+      "question": "What power consumption was measured for Birch?",
+      "config": "A",
+      "ms": 0.42337500053690746,
+      "searches": 1
+    },
+    {
+      "order": "CAB",
+      "question": "What power consumption was measured for Birch?",
+      "config": "B",
+      "ms": 77.9083610032103,
+      "searches": 1
+    },
+    {
+      "order": "CAB",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "C",
+      "ms": 66.52547600242542,
+      "searches": 2
+    },
+    {
+      "order": "CAB",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "A",
+      "ms": 0.44981999963056296,
+      "searches": 1
+    },
+    {
+      "order": "CAB",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "B",
+      "ms": 55.3202900046017,
+      "searches": 1
+    },
+    {
+      "order": "CBA",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "C",
+      "ms": 81.00395599467447,
+      "searches": 1
+    },
+    {
+      "order": "CBA",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "B",
+      "ms": 52.96888399607269,
+      "searches": 1
+    },
+    {
+      "order": "CBA",
+      "question": "What magnitude was recorded for us6000kd0n?",
+      "config": "A",
+      "ms": 0.42173799738520756,
+      "searches": 1
+    },
+    {
+      "order": "CBA",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "C",
+      "ms": 83.50778200110653,
+      "searches": 1
+    },
+    {
+      "order": "CBA",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "B",
+      "ms": 47.169233999738935,
+      "searches": 1
+    },
+    {
+      "order": "CBA",
+      "question": "What depth was recorded for us6000kd0n?",
+      "config": "A",
+      "ms": 0.47938100033206865,
+      "searches": 1
+    },
+    {
+      "order": "CBA",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "C",
+      "ms": 58.929059996444266,
+      "searches": 3
+    },
+    {
+      "order": "CBA",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "B",
+      "ms": 54.97880199982319,
+      "searches": 3
+    },
+    {
+      "order": "CBA",
+      "question": "Compare Aster and Birch median latency.",
+      "config": "A",
+      "ms": 0.3941949980799109,
+      "searches": 1
+    },
+    {
+      "order": "CBA",
+      "question": "What was the archived Birch batch latency?",
+      "config": "C",
+      "ms": 54.79640400153585,
+      "searches": 1
+    },
+    {
+      "order": "CBA",
+      "question": "What was the archived Birch batch latency?",
+      "config": "B",
+      "ms": 36.586629001249094,
+      "searches": 1
+    },
+    {
+      "order": "CBA",
+      "question": "What was the archived Birch batch latency?",
+      "config": "A",
+      "ms": 0.39341200317721814,
+      "searches": 1
+    },
+    {
+      "order": "CBA",
+      "question": "What power consumption was measured for Birch?",
+      "config": "C",
+      "ms": 102.8203259993461,
+      "searches": 2
+    },
+    {
+      "order": "CBA",
+      "question": "What power consumption was measured for Birch?",
+      "config": "B",
+      "ms": 50.89337100071134,
+      "searches": 1
+    },
+    {
+      "order": "CBA",
+      "question": "What power consumption was measured for Birch?",
+      "config": "A",
+      "ms": 0.44210800115251914,
+      "searches": 1
+    },
+    {
+      "order": "CBA",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "C",
+      "ms": 60.77227700006915,
+      "searches": 2
+    },
+    {
+      "order": "CBA",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "B",
+      "ms": 41.524659005517606,
+      "searches": 1
+    },
+    {
+      "order": "CBA",
+      "question": "Which protocol guarantees lunar refrigeration?",
+      "config": "A",
+      "ms": 0.45477999810827896,
+      "searches": 1
+    }
+  ]
+}

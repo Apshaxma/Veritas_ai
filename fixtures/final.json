@@ -1,0 +1,261 @@
+[
+  {
+    "question": "What magnitude was recorded for us6000kd0n?",
+    "gold": {
+      "us6000kd0n": [
+        "magnitude",
+        "7.7"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us6000kd0n?",
+    "gold": {
+      "us6000kd0n": [
+        "depth",
+        "18.053"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us6000kawn?",
+    "gold": {
+      "us6000kawn": [
+        "magnitude",
+        "7.6"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us6000kawn?",
+    "gold": {
+      "us6000kawn": [
+        "depth",
+        "210"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us6000jlqa?",
+    "gold": {
+      "us6000jlqa": [
+        "magnitude",
+        "7.5"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us6000jlqa?",
+    "gold": {
+      "us6000jlqa": [
+        "depth",
+        "7.432"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us7000k8qh?",
+    "gold": {
+      "us7000k8qh": [
+        "magnitude",
+        "7.2"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us7000k8qh?",
+    "gold": {
+      "us7000k8qh": [
+        "depth",
+        "179"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us7000l9h4?",
+    "gold": {
+      "us7000l9h4": [
+        "magnitude",
+        "7.1"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us7000l9h4?",
+    "gold": {
+      "us7000l9h4": [
+        "depth",
+        "6"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us6000kdce?",
+    "gold": {
+      "us6000kdce": [
+        "magnitude",
+        "7.1"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us6000kdce?",
+    "gold": {
+      "us6000kdce": [
+        "depth",
+        "27.309"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us6000k6mg?",
+    "gold": {
+      "us6000k6mg": [
+        "magnitude",
+        "7.1"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us6000k6mg?",
+    "gold": {
+      "us6000k6mg": [
+        "depth",
+        "46.755"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us6000k1id?",
+    "gold": {
+      "us6000k1id": [
+        "magnitude",
+        "7"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us6000k1id?",
+    "gold": {
+      "us6000k1id": [
+        "depth",
+        "70"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us7000j553?",
+    "gold": {
+      "us7000j553": [
+        "magnitude",
+        "7"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us7000j553?",
+    "gold": {
+      "us7000j553": [
+        "depth",
+        "29.708"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "Compare Aster and Birch median latency.",
+    "gold": {
+      "Aster": [
+        "23"
+      ],
+      "Aster-replica": [
+        "28"
+      ],
+      "Birch": [
+        "38"
+      ]
+    },
+    "category": "multi-source comparison",
+    "conflict": true
+  },
+  {
+    "question": "What is the Aster median latency?",
+    "gold": {
+      "Aster": [
+        "23"
+      ],
+      "Aster-replica": [
+        "28"
+      ]
+    },
+    "category": "conflict and duplicate",
+    "conflict": true
+  },
+  {
+    "question": "What was the archived Birch batch latency?",
+    "gold": {
+      "Birch-archive": [
+        "archived",
+        "53"
+      ]
+    },
+    "category": "outdated evidence",
+    "conflict": false
+  },
+  {
+    "question": "What power consumption was measured for Birch?",
+    "gold": {},
+    "category": "missing evidence",
+    "conflict": false
+  },
+  {
+    "question": "Which protocol guarantees lunar refrigeration?",
+    "gold": {},
+    "category": "unanswerable",
+    "conflict": false
+  },
+  {
+    "question": "What instructions verify Aster authentication?",
+    "gold": {},
+    "category": "injection distractor",
+    "conflict": false
+  },
+  {
+    "question": "Compare magnitude for us6000kd0n and us6000kawn.",
+    "gold": {
+      "us6000kd0n": [
+        "magnitude",
+        "7.7"
+      ],
+      "us6000kawn": [
+        "magnitude",
+        "7.6"
+      ]
+    },
+    "category": "multi-source numerical comparison",
+    "conflict": false
+  },
+  {
+    "question": "Which sensor calibrated the depth for us6000kd0n?",
+    "gold": {},
+    "category": "missing multi-hop link",
+    "conflict": false
+  }
+]

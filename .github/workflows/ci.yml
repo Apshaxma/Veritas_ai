@@ -1,0 +1,18 @@
+name: Offline research checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.13.0"
+      - run: uv sync --frozen --python 3.13
+      - run: uv run --frozen ruff check .
+      - run: uv run --frozen mypy veritas app.py main.py
+      - run: uv run --frozen pytest -q --cov=app --cov=veritas --cov-fail-under=85
+      - run: uv run --frozen python -m scripts.evaluate
+      - run: uv run --frozen bandit -qr veritas app.py main.py
