@@ -26,3 +26,11 @@ A stock Gitleaks history scan identified the Google-key addition in a1bc6d4. The
 A second scan of all tracked blobs in the submitted ancestry confirmed both signatures in main.py in exactly the nine recorded revisions. The submitted tree passed Gitleaks. The full-history scanner still reported the historical introduction. No historical values were printed or used. The example file carries empty credential fields and the ignore rules cover .env files, Streamlit secrets, private keys and credential JSON. The provider configuration requires explicit environment values and opt-in for hosted processing.
 
 The repository links the April 2025 assignment and identifies its author, but supplies neither a rights grant for the assignment nor an authoritative license file. The old Streamlit account, provider consoles, organization policies and CI secret stores were unavailable to the auditor. Confirm revocation of both keys, inspect those deployment environments for reuse, confirm redistribution rights in writing and approve the exact candidate SHA before any push.
+
+## Final release preparation
+
+The owner explicitly confirmed publication rights for explanation.pdf and the historical assignment material, including distribution in Git history. This records the owner’s attestation. A software-license grant is a separate decision.
+
+The two published keys still appear in nine earlier revisions. Deletion from the current tree and a clean scanner result cannot establish provider revocation. Provider revocation, both usage and billing reviews, and a check for reuse in deployment and CI secret stores require affirmative owner confirmation. Never attach key values or unredacted historical diffs to a PR.
+
+Revocation takes priority over history cleanup. After both keys have been revoked, reassess whether removing historical blobs is warranted by organizational policy or residual confidentiality concerns. A coordinated rewrite changes commit IDs and cannot retract forks, old clones or cached diffs. It requires separate owner approval. A PR against main can also display historical deleted lines in its diff. The redacted local diff is the safe review copy.
