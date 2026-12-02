@@ -8,8 +8,8 @@ from langchain_core.language_models.llms import LLM
 from langgraph.graph import StateGraph
 import google.generativeai as genai
 
-os.environ['TAVILY_API_KEY'] = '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'
-os.environ['GOOGLE_API_KEY'] = 'AIzaSyBS7fzCawaHqWTZcCm4IKOnxz72DrahpJg'
+os.environ['TAVILY_API_KEY'] = ''
+os.environ['GOOGLE_API_KEY'] = ''
 
 tavily_tool = TavilySearchResults(k=5)
 

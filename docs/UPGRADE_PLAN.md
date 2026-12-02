@@ -1,0 +1,2 @@
+# Bounded cycle
+Freeze separate source partitions and answer keys before implementing retrieval. Compare a one-query sequential extractive proxy (A), an approved plan with a ledger (B), and the same graph with one follow-up round (C). Prefer B unless C increases required evidence recovery without increasing unsupported findings. Use identical captured inputs, no model, a four-query cap and eight-source cap. Keep historical Gemini performance unknown.

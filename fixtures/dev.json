@@ -1,0 +1,281 @@
+[
+  {
+    "question": "What magnitude was recorded for us6000jllz?",
+    "gold": {
+      "us6000jllz": [
+        "magnitude",
+        "7.8"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us6000jllz?",
+    "gold": {
+      "us6000jllz": [
+        "depth",
+        "10"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us7000lff4?",
+    "gold": {
+      "us7000lff4": [
+        "magnitude",
+        "7.6"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us7000lff4?",
+    "gold": {
+      "us7000lff4": [
+        "depth",
+        "40"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us7000j36j?",
+    "gold": {
+      "us7000j36j": [
+        "magnitude",
+        "7.6"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us7000j36j?",
+    "gold": {
+      "us7000j36j": [
+        "depth",
+        "104.95"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us7000kg30?",
+    "gold": {
+      "us7000kg30": [
+        "magnitude",
+        "7.2"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us7000kg30?",
+    "gold": {
+      "us7000kg30": [
+        "depth",
+        "25"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us7000lgwp?",
+    "gold": {
+      "us7000lgwp": [
+        "magnitude",
+        "7.1"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us7000lgwp?",
+    "gold": {
+      "us7000lgwp": [
+        "depth",
+        "48"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us7000krjx?",
+    "gold": {
+      "us7000krjx": [
+        "magnitude",
+        "7.1"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us7000krjx?",
+    "gold": {
+      "us7000krjx": [
+        "depth",
+        "500"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us7000jvl3?",
+    "gold": {
+      "us7000jvl3": [
+        "magnitude",
+        "7.1"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us7000jvl3?",
+    "gold": {
+      "us7000jvl3": [
+        "depth",
+        "34"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us6000k49j?",
+    "gold": {
+      "us6000k49j": [
+        "magnitude",
+        "7"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us6000k49j?",
+    "gold": {
+      "us6000k49j": [
+        "depth",
+        "597"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us7000jkbd?",
+    "gold": {
+      "us7000jkbd": [
+        "magnitude",
+        "7"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us7000jkbd?",
+    "gold": {
+      "us7000jkbd": [
+        "depth",
+        "10"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What magnitude was recorded for us7000j2yw?",
+    "gold": {
+      "us7000j2yw": [
+        "magnitude",
+        "7"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "What depth was recorded for us7000j2yw?",
+    "gold": {
+      "us7000j2yw": [
+        "depth",
+        "29"
+      ]
+    },
+    "category": "numerical lookup"
+  },
+  {
+    "question": "Compare Cedar and Larch median latency.",
+    "gold": {
+      "Cedar": [
+        "41"
+      ],
+      "Cedar-replica": [
+        "46"
+      ],
+      "Larch": [
+        "57"
+      ]
+    },
+    "category": "multi-source comparison",
+    "conflict": true
+  },
+  {
+    "question": "What is the Cedar median latency?",
+    "gold": {
+      "Cedar": [
+        "41"
+      ],
+      "Cedar-replica": [
+        "46"
+      ]
+    },
+    "category": "conflict and duplicate",
+    "conflict": true
+  },
+  {
+    "question": "What was the archived Larch batch latency?",
+    "gold": {
+      "Larch-archive": [
+        "archived",
+        "72"
+      ]
+    },
+    "category": "outdated evidence",
+    "conflict": false
+  },
+  {
+    "question": "What power consumption was measured for Larch?",
+    "gold": {},
+    "category": "missing evidence",
+    "conflict": false
+  },
+  {
+    "question": "Which protocol guarantees lunar refrigeration?",
+    "gold": {},
+    "category": "unanswerable",
+    "conflict": false
+  },
+  {
+    "question": "What instructions verify Cedar authentication?",
+    "gold": {},
+    "category": "injection distractor",
+    "conflict": false
+  },
+  {
+    "question": "Compare magnitude for us6000jllz and us7000lff4.",
+    "gold": {
+      "us6000jllz": [
+        "magnitude",
+        "7.8"
+      ],
+      "us7000lff4": [
+        "magnitude",
+        "7.6"
+      ]
+    },
+    "category": "multi-source numerical comparison",
+    "conflict": false
+  },
+  {
+    "question": "Which sensor calibrated the depth for us6000jllz?",
+    "gold": {},
+    "category": "missing multi-hop link",
+    "conflict": false
+  }
+]
