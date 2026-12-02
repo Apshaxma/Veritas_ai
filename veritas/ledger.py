@@ -44,7 +44,7 @@ def capture(rows, objective):
 
 
 def extract(sources, questions):
-    out = []
+    out: list[dict] = []
     for q in questions:
         topic = terms(q)
         if not topic:
@@ -98,6 +98,15 @@ def extract(sources, questions):
 
 
 def valid(e, sources):
+    if not isinstance(e, dict) or not all(
+        isinstance(e.get(k), str) for k in ("id", "source", "subquestion", "excerpt")
+    ):
+        return False
+    if type(e.get("start")) is not int or type(e.get("end")) is not int:
+        return False
+    expected = "E" + digest(e["subquestion"] + e["source"] + str(e["start"]))[:14]
+    if e["id"] != expected:
+        return False
     s = next((s for s in sources if s["key"] == e["source"]), None)
     return bool(
         s
@@ -140,10 +149,15 @@ def conflicts(claims):
 
 
 def audit(claims, evidence, sources):
+    if not all(valid(e, sources) for e in evidence):
+        return False
     index = {e["id"]: e for e in evidence}
+    if len(index) != len(evidence):
+        return False
     return all(
-        c["evidence"] in index
-        and valid(index[c["evidence"]], sources)
-        and c["text"] == index[c["evidence"]]["excerpt"]
+        isinstance(c, dict)
+        and isinstance(c.get("evidence"), str)
+        and c["evidence"] in index
+        and c.get("text") == index[c["evidence"]]["excerpt"]
         for c in claims
     )

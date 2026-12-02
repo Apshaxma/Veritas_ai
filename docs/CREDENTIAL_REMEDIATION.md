@@ -21,3 +21,8 @@ Known Google and Tavily key signatures across every reachable revision at intake
 The original README linked a Streamlit deployment. No tracked Streamlit secrets file or deployment manifest appeared in the baseline tree. The contents of the remote deployment environment are unknown. Check the Streamlit dashboard and provider usage histories directly. Remove obsolete deployment references or credentials after review.
 
 A stock Gitleaks history scan identified the Google-key addition in a1bc6d4. The supplementary provider-pattern scan also found the Tavily key across the nine revisions above. The historical finding is expected until the owner separately decides on history handling. A clean current-tree scan only addresses the current checkout.
+
+## Independent verification
+A second scan of all tracked blobs in the submitted ancestry confirmed both signatures in main.py in exactly the nine recorded revisions. The submitted tree passed Gitleaks. The full-history scanner still reported the historical introduction. No historical values were printed or used. The example file carries empty credential fields and the ignore rules cover .env files, Streamlit secrets, private keys and credential JSON. The provider configuration requires explicit environment values and opt-in for hosted processing.
+
+The repository links the April 2025 assignment and identifies its author, but supplies neither a rights grant for the assignment nor an authoritative license file. The old Streamlit account, provider consoles, organization policies and CI secret stores were unavailable to the auditor. Confirm revocation of both keys, inspect those deployment environments for reuse, confirm redistribution rights in writing and approve the exact candidate SHA before any push.

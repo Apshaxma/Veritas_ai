@@ -49,6 +49,8 @@ def test_public_only(monkeypatch, ip):
 
 
 def test_transport(monkeypatch):
+    monkeypatch.setenv("HTTPS_PROXY", "http://unused.invalid:9999")
+    monkeypatch.setenv("ALL_PROXY", "http://unused.invalid:9999")
     async def addr(host):
         return "8.8.8.8"
 

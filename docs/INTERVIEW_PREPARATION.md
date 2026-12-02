@@ -65,4 +65,7 @@ Answer each question against a concrete function, test or result. If the impleme
 - **1:30–2:20** Show the 7.8 finding, its USGS event identifier, evidence span and captured rendering. Open the source explorer and explain the timestamp.
 - **2:20–3:15** Run “What is the Aster median latency?” Show the two simulated measurements and the mirror. Explain the unresolved disagreement.
 - **3:15–4:00** Run the lunar refrigeration question and inspect the abstention. Export the first report and inspect its identifiers.
-- **4:00–5:00** Show the final comparison, including the four unsupported findings, absence of paid calls and reason for retaining B. End with the provider revocation and independent evaluation still required.
+- **4:00–5:00** Show the final comparison, including the submitted four unsupported findings and the repaired run’s remaining one, absence of paid calls and reason for retaining B. End with the provider revocation and independent evaluation still required.
+
+### Audit demo variation
+At minute four, compare the 26/26 original required-item recovery with 8/21 required passages on the independent corpus. Use the peak-power question to show a correct citation answering the wrong operating condition. Explain why a successful local Ollama query plan is distinct from a model-generated research report.

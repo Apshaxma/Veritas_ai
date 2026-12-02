@@ -169,7 +169,8 @@ async def cancel(ident: str):
         task = jobs[ident]
         task.cancel()
         await asyncio.gather(task, return_exceptions=True)
-        if jobs.pop(ident, None):
+        if jobs.get(ident) is task:
+            jobs.pop(ident)
             store.save(ident, "cancelled", get(ident)["state"])
     return get(ident)
 

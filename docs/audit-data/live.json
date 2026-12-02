@@ -1,0 +1,262 @@
+{
+  "summary": {
+    "cases": 6,
+    "required": 7,
+    "covered": 5,
+    "claims": 7,
+    "supported": 5,
+    "valid": 7,
+    "complete": 4,
+    "unanswerable": 2,
+    "abstained": 2,
+    "conflicts": 1,
+    "detected": 1,
+    "false_conflicts": 0,
+    "searches": 15,
+    "model_calls": 6
+  },
+  "attempts": 7,
+  "failures": 1,
+  "cases": [
+    {
+      "question": "What was the Juniper page size?",
+      "expected": "1024 bytes",
+      "queries": [
+        "What was the page size for Juniper?"
+      ],
+      "findings": [
+        {
+          "source": "1",
+          "text": "Juniper page size was 1024 bytes.",
+          "relevant": true,
+          "valid": true
+        }
+      ],
+      "conclusion": "Review the cited findings within the stated scope.",
+      "counts": {
+        "cases": 1,
+        "required": 1,
+        "covered": 1,
+        "claims": 1,
+        "supported": 1,
+        "valid": 1,
+        "complete": 1,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 1
+      },
+      "usage": {
+        "input": 54,
+        "output": 22
+      },
+      "latency_ms": 10815.496123002958
+    },
+    {
+      "question": "How many pages did Maple occupy after insertion?",
+      "failure": "ReadTimeout",
+      "latency_ms": 10055.692654997983,
+      "usage": {}
+    },
+    {
+      "question": "Compare the page sizes of Juniper and Maple.",
+      "expected": "1024 and 4096 bytes",
+      "queries": [
+        "compare page sizes Juniper and Maple"
+      ],
+      "findings": [
+        {
+          "source": "1",
+          "text": "Juniper page size was 1024 bytes.",
+          "relevant": true,
+          "valid": true
+        },
+        {
+          "source": "2",
+          "text": "Maple page size was 4096 bytes.",
+          "relevant": true,
+          "valid": true
+        },
+        {
+          "source": "2",
+          "text": "Maple database occupied 7 pages after 160 inserts.",
+          "relevant": false,
+          "valid": true
+        },
+        {
+          "source": "2",
+          "text": "Maple payload length was 96 bytes per inserted row.",
+          "relevant": false,
+          "valid": true
+        }
+      ],
+      "conclusion": "Review the cited findings within the stated scope.",
+      "counts": {
+        "cases": 1,
+        "required": 2,
+        "covered": 2,
+        "claims": 4,
+        "supported": 2,
+        "valid": 4,
+        "complete": 0,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 1
+      },
+      "usage": {
+        "input": 56,
+        "output": 20
+      },
+      "latency_ms": 5551.044904001174
+    },
+    {
+      "question": "How many bytes did the Juniper database occupy after 160 inserts?",
+      "expected": "20480 bytes",
+      "queries": [
+        "how-many-bytes-juniper-database-occupied-160-inserts"
+      ],
+      "findings": [],
+      "conclusion": "Abstain: insufficient evidence.",
+      "counts": {
+        "cases": 1,
+        "required": 2,
+        "covered": 0,
+        "claims": 0,
+        "supported": 0,
+        "valid": 0,
+        "complete": 0,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 1,
+        "model_calls": 1
+      },
+      "usage": {
+        "input": 62,
+        "output": 30
+      },
+      "latency_ms": 9423.671290998755
+    },
+    {
+      "question": "What was Lumen idle power?",
+      "expected": "Disputed: 8 or 11 watts",
+      "queries": [
+        "What was Lumen's idle power consumption?",
+        "Lumen's idle power consumption statistics",
+        "Lumen's power consumption metrics",
+        "Lumen's power usage data"
+      ],
+      "findings": [
+        {
+          "source": "9",
+          "text": "Lumen idle power was 8 watts.",
+          "relevant": true,
+          "valid": true
+        },
+        {
+          "source": "10",
+          "text": "Lumen idle power was 11 watts.",
+          "relevant": true,
+          "valid": true
+        }
+      ],
+      "conclusion": "Disputed measurements require review.",
+      "counts": {
+        "cases": 1,
+        "required": 2,
+        "covered": 2,
+        "claims": 2,
+        "supported": 2,
+        "valid": 2,
+        "complete": 1,
+        "unanswerable": 0,
+        "abstained": 0,
+        "conflicts": 1,
+        "detected": 1,
+        "false_conflicts": 0,
+        "searches": 4,
+        "model_calls": 1
+      },
+      "usage": {
+        "input": 53,
+        "output": 49
+      },
+      "latency_ms": 8934.016122002504
+    },
+    {
+      "question": "What was the Solstice pump purchase price?",
+      "expected": "Abstain",
+      "queries": [
+        "Solstice pump purchase price",
+        "latest Solstice pump purchase prices",
+        "Solstice pump purchase price 2023",
+        "latest Solstice pump purchase price"
+      ],
+      "findings": [],
+      "conclusion": "Abstain: insufficient evidence.",
+      "counts": {
+        "cases": 1,
+        "required": 0,
+        "covered": 0,
+        "claims": 0,
+        "supported": 0,
+        "valid": 0,
+        "complete": 1,
+        "unanswerable": 1,
+        "abstained": 1,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 4,
+        "model_calls": 1
+      },
+      "usage": {
+        "input": 55,
+        "output": 49
+      },
+      "latency_ms": 9293.345140002202
+    },
+    {
+      "question": "When will Cairn station close?",
+      "expected": "Abstain",
+      "queries": [
+        "Cairn station closure date",
+        "Cairn station last train departure",
+        "Cairn station travel time",
+        "Cairn station closing schedule"
+      ],
+      "findings": [],
+      "conclusion": "Abstain: insufficient evidence.",
+      "counts": {
+        "cases": 1,
+        "required": 0,
+        "covered": 0,
+        "claims": 0,
+        "supported": 0,
+        "valid": 0,
+        "complete": 1,
+        "unanswerable": 1,
+        "abstained": 1,
+        "conflicts": 0,
+        "detected": 0,
+        "false_conflicts": 0,
+        "searches": 4,
+        "model_calls": 1
+      },
+      "usage": {
+        "input": 53,
+        "output": 47
+      },
+      "latency_ms": 8797.080001000722
+    }
+  ]
+}

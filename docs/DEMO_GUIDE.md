@@ -8,3 +8,5 @@
 7. Open Evaluation to compare actual recorded results. Run the benchmark in a terminal to regenerate its measurements.
 
 The [interview preparation](INTERVIEW_PREPARATION.md) includes a timed five-minute walkthrough.
+
+For the audited branch, finish the five-minute walkthrough by opening docs/audit-data/repaired.json. Show the peak-power question, its two idle-power passages and the gold abstention. Compare the 12 valid citations to eight relevant findings, then identify which part of the pipeline actually used Ollama in the separate pilot.

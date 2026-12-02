@@ -10,3 +10,8 @@ Each evidence row points to a source key, retrieval timestamp, matched terms, an
 The engine emits extractive claims. A verifier checks the span against the capture and resolves the evidence ID before rendering. One status reflects attribution and snippet limitations. The scored support measure additionally asks whether the cited source and required answer fragments match the independent reference key. One can pass the first check while failing the second. Numeric conflicts group passages with identical text after masking numbers. Changes in methodology, paraphrased negation, definitions and temporal drift still require human judgment.
 
 A missing subquestion can trigger one extra search. Reports retain disagreements, limits and unanswered questions. Review each claim's unit, scope and date before interpreting it. No calibrated confidence score or autonomous semantic adjudication is used.
+
+## Audit revision
+On a split comparison using “compare X for A and B”, carry X into the second subquestion. Prefer passages matching every significant term if any exist for that subquestion. Otherwise use the previous partial-overlap rule. This removes some wrong-attribute and wrong-subject passages, but cannot guarantee agreement about meaning, units or dates. More complete lexical matches may crowd out a meaningful paraphrase. The online model can author query suggestions; downstream verification and findings remain extractive.
+
+Evaluate span fidelity, relevance to the requested measurement, completeness of the answer and correct handling of uncertainty separately. For a derived value, recovering the premises earns evidence credit. A complete answer also requires the requested calculation or relationship. [Frozen rubric](../fixtures/audit/PROTOCOL.md)

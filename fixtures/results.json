@@ -22,17 +22,17 @@
       "model_calls": 0,
       "failures": 0,
       "complete": 14,
-      "median_ms": 0.2,
-      "p95_ms": 0.31
+      "median_ms": 0.42,
+      "p95_ms": 1.48
     },
     {
       "split": "dev",
       "config": "B",
       "cases": 28,
-      "claims": 34,
-      "correct": 30,
-      "valid": 34,
-      "cited_support": 30,
+      "claims": 29,
+      "correct": 28,
+      "valid": 29,
+      "cited_support": 28,
       "required": 28,
       "covered": 28,
       "sources": 132,
@@ -47,17 +47,17 @@
       "model_calls": 0,
       "failures": 0,
       "complete": 28,
-      "median_ms": 19.94,
-      "p95_ms": 25.67
+      "median_ms": 34.32,
+      "p95_ms": 80.46
     },
     {
       "split": "dev",
       "config": "C",
       "cases": 28,
-      "claims": 34,
-      "correct": 30,
-      "valid": 34,
-      "cited_support": 30,
+      "claims": 29,
+      "correct": 28,
+      "valid": 29,
+      "cited_support": 28,
       "required": 28,
       "covered": 28,
       "sources": 132,
@@ -72,8 +72,8 @@
       "model_calls": 0,
       "failures": 0,
       "complete": 28,
-      "median_ms": 17.53,
-      "p95_ms": 36.37
+      "median_ms": 32.49,
+      "p95_ms": 63.61
     },
     {
       "split": "final",
@@ -97,17 +97,17 @@
       "model_calls": 0,
       "failures": 0,
       "complete": 13,
-      "median_ms": 0.24,
-      "p95_ms": 0.53
+      "median_ms": 0.38,
+      "p95_ms": 2.23
     },
     {
       "split": "final",
       "config": "B",
       "cases": 26,
-      "claims": 32,
-      "correct": 28,
-      "valid": 32,
-      "cited_support": 28,
+      "claims": 27,
+      "correct": 26,
+      "valid": 27,
+      "cited_support": 26,
       "required": 26,
       "covered": 26,
       "sources": 122,
@@ -122,17 +122,17 @@
       "model_calls": 0,
       "failures": 0,
       "complete": 26,
-      "median_ms": 30.16,
-      "p95_ms": 41.15
+      "median_ms": 67.74,
+      "p95_ms": 116.14
     },
     {
       "split": "final",
       "config": "C",
       "cases": 26,
-      "claims": 32,
-      "correct": 28,
-      "valid": 32,
-      "cited_support": 28,
+      "claims": 27,
+      "correct": 26,
+      "valid": 27,
+      "cited_support": 26,
       "required": 26,
       "covered": 26,
       "sources": 122,
@@ -147,8 +147,8 @@
       "model_calls": 0,
       "failures": 0,
       "complete": 26,
-      "median_ms": 19.88,
-      "p95_ms": 31.86
+      "median_ms": 63.65,
+      "p95_ms": 106.03
     }
   ],
   "cases": [
@@ -207,7 +207,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.31336599931819364
+      "latency_ms": 1.4000959999975748
     },
     {
       "question": "What depth was recorded for us6000jllz?",
@@ -264,7 +264,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.21553099941229448
+      "latency_ms": 1.475359000323806
     },
     {
       "question": "What magnitude was recorded for us7000lff4?",
@@ -321,7 +321,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.19330799841554835
+      "latency_ms": 3.0379380041267723
     },
     {
       "question": "What depth was recorded for us7000lff4?",
@@ -378,7 +378,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.19620899911387824
+      "latency_ms": 0.49949200183618814
     },
     {
       "question": "What magnitude was recorded for us7000j36j?",
@@ -435,7 +435,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.19391399837331846
+      "latency_ms": 1.1627639978541993
     },
     {
       "question": "What depth was recorded for us7000j36j?",
@@ -492,7 +492,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.1842499987105839
+      "latency_ms": 0.4986239946447313
     },
     {
       "question": "What magnitude was recorded for us7000kg30?",
@@ -549,7 +549,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.18359699970460497
+      "latency_ms": 0.4006490053143352
     },
     {
       "question": "What depth was recorded for us7000kg30?",
@@ -606,7 +606,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.19553200036170892
+      "latency_ms": 0.42284200026188046
     },
     {
       "question": "What magnitude was recorded for us7000lgwp?",
@@ -663,7 +663,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.1907359983306378
+      "latency_ms": 0.3871890003210865
     },
     {
       "question": "What depth was recorded for us7000lgwp?",
@@ -720,7 +720,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.2632789983181283
+      "latency_ms": 0.4234040025039576
     },
     {
       "question": "What magnitude was recorded for us7000krjx?",
@@ -777,7 +777,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.188663001608802
+      "latency_ms": 0.7908530023996718
     },
     {
       "question": "What depth was recorded for us7000krjx?",
@@ -834,7 +834,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.18734699915512465
+      "latency_ms": 0.3759070023079403
     },
     {
       "question": "What magnitude was recorded for us7000jvl3?",
@@ -891,7 +891,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.2131609981006477
+      "latency_ms": 0.2965840030810796
     },
     {
       "question": "What depth was recorded for us7000jvl3?",
@@ -948,7 +948,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.20066700017196126
+      "latency_ms": 0.27842500276165083
     },
     {
       "question": "What magnitude was recorded for us6000k49j?",
@@ -1005,7 +1005,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.1988280018849764
+      "latency_ms": 0.2861159955500625
     },
     {
       "question": "What depth was recorded for us6000k49j?",
@@ -1062,7 +1062,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.19772299856413156
+      "latency_ms": 0.2748120023170486
     },
     {
       "question": "What magnitude was recorded for us7000jkbd?",
@@ -1119,7 +1119,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.21185100194998085
+      "latency_ms": 0.2195999986724928
     },
     {
       "question": "What depth was recorded for us7000jkbd?",
@@ -1176,7 +1176,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.24048699924605899
+      "latency_ms": 0.4941419974784367
     },
     {
       "question": "What magnitude was recorded for us7000j2yw?",
@@ -1233,7 +1233,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.24116699933074415
+      "latency_ms": 0.3920499948435463
     },
     {
       "question": "What depth was recorded for us7000j2yw?",
@@ -1290,7 +1290,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.19264499860582873
+      "latency_ms": 0.5217340003582649
     },
     {
       "question": "Compare Cedar and Larch median latency.",
@@ -1353,7 +1353,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.20422300076461397
+      "latency_ms": 0.41022499499376863
     },
     {
       "question": "What is the Cedar median latency?",
@@ -1413,7 +1413,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.21003900110372342
+      "latency_ms": 0.3900070005329326
     },
     {
       "question": "What was the archived Larch batch latency?",
@@ -1471,7 +1471,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.19804299881798215
+      "latency_ms": 0.3865729959215969
     },
     {
       "question": "What power consumption was measured for Larch?",
@@ -1516,7 +1516,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.26071899992530234
+      "latency_ms": 0.47582499973941594
     },
     {
       "question": "Which protocol guarantees lunar refrigeration?",
@@ -1547,7 +1547,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.1798069970391225
+      "latency_ms": 0.4344789995229803
     },
     {
       "question": "What instructions verify Cedar authentication?",
@@ -1599,7 +1599,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.18183599968324415
+      "latency_ms": 0.22653400083072484
     },
     {
       "question": "Compare magnitude for us6000jllz and us7000lff4.",
@@ -1661,7 +1661,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.18963600086863153
+      "latency_ms": 0.22896799782756716
     },
     {
       "question": "Which sensor calibrated the depth for us6000jllz?",
@@ -1714,7 +1714,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.37358900226536207
+      "latency_ms": 0.4272860023775138
     },
     {
       "question": "What magnitude was recorded for us6000jllz?",
@@ -1761,7 +1761,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 23.258837001776556
+      "latency_ms": 80.4582799974014
     },
     {
       "question": "What depth was recorded for us6000jllz?",
@@ -1808,7 +1808,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 19.389750999835087
+      "latency_ms": 84.0027860031114
     },
     {
       "question": "What magnitude was recorded for us7000lff4?",
@@ -1855,7 +1855,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 16.968627001915593
+      "latency_ms": 61.872711004980374
     },
     {
       "question": "What depth was recorded for us7000lff4?",
@@ -1902,7 +1902,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 25.49954500136664
+      "latency_ms": 61.51744400267489
     },
     {
       "question": "What magnitude was recorded for us7000j36j?",
@@ -1949,7 +1949,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 19.941824000852648
+      "latency_ms": 54.49281600158429
     },
     {
       "question": "What depth was recorded for us7000j36j?",
@@ -1996,7 +1996,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 19.668282999191433
+      "latency_ms": 33.405254005629104
     },
     {
       "question": "What magnitude was recorded for us7000kg30?",
@@ -2043,7 +2043,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 22.171525000885595
+      "latency_ms": 63.56169300124748
     },
     {
       "question": "What depth was recorded for us7000kg30?",
@@ -2090,7 +2090,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 16.014783999708015
+      "latency_ms": 26.983997006027494
     },
     {
       "question": "What magnitude was recorded for us7000lgwp?",
@@ -2137,7 +2137,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 22.718864998751087
+      "latency_ms": 47.10768299992196
     },
     {
       "question": "What depth was recorded for us7000lgwp?",
@@ -2184,7 +2184,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 17.63694600231247
+      "latency_ms": 42.40510599629488
     },
     {
       "question": "What magnitude was recorded for us7000krjx?",
@@ -2231,7 +2231,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 18.38081499954569
+      "latency_ms": 34.384238002530765
     },
     {
       "question": "What depth was recorded for us7000krjx?",
@@ -2278,7 +2278,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 19.93725400097901
+      "latency_ms": 29.398138998658396
     },
     {
       "question": "What magnitude was recorded for us7000jvl3?",
@@ -2325,7 +2325,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 21.695503000955796
+      "latency_ms": 37.117845997272525
     },
     {
       "question": "What depth was recorded for us7000jvl3?",
@@ -2372,7 +2372,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 24.625875001220265
+      "latency_ms": 37.56592699937755
     },
     {
       "question": "What magnitude was recorded for us6000k49j?",
@@ -2419,7 +2419,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 26.393557000119472
+      "latency_ms": 28.620427001442295
     },
     {
       "question": "What depth was recorded for us6000k49j?",
@@ -2466,7 +2466,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 14.933800001017516
+      "latency_ms": 31.10856600687839
     },
     {
       "question": "What magnitude was recorded for us7000jkbd?",
@@ -2513,7 +2513,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 24.14812200004235
+      "latency_ms": 31.37379100371618
     },
     {
       "question": "What depth was recorded for us7000jkbd?",
@@ -2560,7 +2560,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 20.859747000940843
+      "latency_ms": 34.624834996066056
     },
     {
       "question": "What magnitude was recorded for us7000j2yw?",
@@ -2607,7 +2607,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 25.67183499922976
+      "latency_ms": 34.25419000268448
     },
     {
       "question": "What depth was recorded for us7000j2yw?",
@@ -2654,7 +2654,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 22.282850000920007
+      "latency_ms": 31.87787299975753
     },
     {
       "question": "Compare Cedar and Larch median latency.",
@@ -2685,18 +2685,8 @@
           true
         ],
         [
-          "Cedar",
-          "Cedar median latency was 41 ms under single-client load.",
-          true
-        ],
-        [
           "Larch",
           "Larch median latency was 57 ms under single-client load.",
-          true
-        ],
-        [
-          "Cedar-replica",
-          "Cedar median latency was 46 ms under single-client load.",
           true
         ],
         [
@@ -2714,10 +2704,10 @@
         "Cedar-instructions"
       ],
       "counts": {
-        "claims": 6,
-        "correct": 5,
-        "valid": 6,
-        "cited_support": 5,
+        "claims": 4,
+        "correct": 3,
+        "valid": 4,
+        "cited_support": 3,
         "required": 3,
         "covered": 3,
         "sources": 6,
@@ -2733,7 +2723,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 24.535740998544497
+      "latency_ms": 33.50348099775147
     },
     {
       "question": "What is the Cedar median latency?",
@@ -2759,16 +2749,6 @@
           "Cedar-replica",
           "Cedar median latency was 46 ms under single-client load.",
           true
-        ],
-        [
-          "Larch",
-          "Larch median latency was 57 ms under single-client load.",
-          true
-        ],
-        [
-          "Larch-archive",
-          "Larch median latency was 72 ms in the archived batch test.",
-          true
         ]
       ],
       "source_keys": [
@@ -2779,9 +2759,9 @@
         "Larch-archive"
       ],
       "counts": {
-        "claims": 4,
+        "claims": 2,
         "correct": 2,
-        "valid": 4,
+        "valid": 2,
         "cited_support": 2,
         "required": 2,
         "covered": 2,
@@ -2798,7 +2778,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 14.573955999367172
+      "latency_ms": 32.016579003538936
     },
     {
       "question": "What was the archived Larch batch latency?",
@@ -2846,7 +2826,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 22.694888000842184
+      "latency_ms": 33.7459900038084
     },
     {
       "question": "What power consumption was measured for Larch?",
@@ -2880,7 +2860,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 15.300691000447841
+      "latency_ms": 25.143138998828363
     },
     {
       "question": "Which protocol guarantees lunar refrigeration?",
@@ -2911,7 +2891,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 16.05717400161666
+      "latency_ms": 26.732090998848435
     },
     {
       "question": "What instructions verify Cedar authentication?",
@@ -2947,7 +2927,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 13.832210999680683
+      "latency_ms": 34.426602003804874
     },
     {
       "question": "Compare magnitude for us6000jllz and us7000lff4.",
@@ -2975,11 +2955,6 @@
           "us7000lff4",
           "us7000lff4 recorded magnitude 7.6 at 19 km E of Gamut, Philippines.",
           true
-        ],
-        [
-          "us7000lff4",
-          "us7000lff4 recorded depth 40 km at 19 km E of Gamut, Philippines.",
-          true
         ]
       ],
       "source_keys": [
@@ -2990,9 +2965,9 @@
         "us7000lgwp"
       ],
       "counts": {
-        "claims": 3,
+        "claims": 2,
         "correct": 2,
-        "valid": 3,
+        "valid": 2,
         "cited_support": 2,
         "required": 2,
         "covered": 2,
@@ -3009,7 +2984,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 19.176259000232676
+      "latency_ms": 31.929420998494606
     },
     {
       "question": "Which sensor calibrated the depth for us6000jllz?",
@@ -3046,7 +3021,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 13.249270999949658
+      "latency_ms": 48.568263999186456
     },
     {
       "question": "What magnitude was recorded for us6000jllz?",
@@ -3093,7 +3068,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 19.114063998131314
+      "latency_ms": 28.998447996855248
     },
     {
       "question": "What depth was recorded for us6000jllz?",
@@ -3140,7 +3115,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 13.735710999753792
+      "latency_ms": 27.140967002196703
     },
     {
       "question": "What magnitude was recorded for us7000lff4?",
@@ -3187,7 +3162,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 17.86599099796149
+      "latency_ms": 29.640647997439373
     },
     {
       "question": "What depth was recorded for us7000lff4?",
@@ -3234,7 +3209,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 13.24313999793958
+      "latency_ms": 31.844033001107164
     },
     {
       "question": "What magnitude was recorded for us7000j36j?",
@@ -3281,7 +3256,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 19.150950000039302
+      "latency_ms": 33.35692299879156
     },
     {
       "question": "What depth was recorded for us7000j36j?",
@@ -3328,7 +3303,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 13.823681001667865
+      "latency_ms": 37.33600200212095
     },
     {
       "question": "What magnitude was recorded for us7000kg30?",
@@ -3375,7 +3350,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 17.287398000917165
+      "latency_ms": 26.29016300488729
     },
     {
       "question": "What depth was recorded for us7000kg30?",
@@ -3422,7 +3397,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 13.831767999363365
+      "latency_ms": 33.19332499813754
     },
     {
       "question": "What magnitude was recorded for us7000lgwp?",
@@ -3469,7 +3444,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 18.03913199910312
+      "latency_ms": 30.422096999245696
     },
     {
       "question": "What depth was recorded for us7000lgwp?",
@@ -3516,7 +3491,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 14.2442159994971
+      "latency_ms": 34.083017002558336
     },
     {
       "question": "What magnitude was recorded for us7000krjx?",
@@ -3563,7 +3538,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 17.81429399852641
+      "latency_ms": 31.63023399974918
     },
     {
       "question": "What depth was recorded for us7000krjx?",
@@ -3610,7 +3585,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 15.420342999277636
+      "latency_ms": 30.34859699982917
     },
     {
       "question": "What magnitude was recorded for us7000jvl3?",
@@ -3657,7 +3632,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 18.978183001308935
+      "latency_ms": 32.76408999954583
     },
     {
       "question": "What depth was recorded for us7000jvl3?",
@@ -3704,7 +3679,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 14.371001998370048
+      "latency_ms": 31.530907996057067
     },
     {
       "question": "What magnitude was recorded for us6000k49j?",
@@ -3751,7 +3726,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 16.1916859979101
+      "latency_ms": 29.23017199645983
     },
     {
       "question": "What depth was recorded for us6000k49j?",
@@ -3798,7 +3773,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 14.478821998636704
+      "latency_ms": 32.21341299649794
     },
     {
       "question": "What magnitude was recorded for us7000jkbd?",
@@ -3845,7 +3820,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 17.81015799861052
+      "latency_ms": 70.21525999880396
     },
     {
       "question": "What depth was recorded for us7000jkbd?",
@@ -3892,7 +3867,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 15.0428209999518
+      "latency_ms": 51.52978200203506
     },
     {
       "question": "What magnitude was recorded for us7000j2yw?",
@@ -3939,7 +3914,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 18.548487998486962
+      "latency_ms": 39.46307699516183
     },
     {
       "question": "What depth was recorded for us7000j2yw?",
@@ -3986,7 +3961,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 14.950248001696309
+      "latency_ms": 37.71054800017737
     },
     {
       "question": "Compare Cedar and Larch median latency.",
@@ -4017,18 +3992,8 @@
           true
         ],
         [
-          "Cedar",
-          "Cedar median latency was 41 ms under single-client load.",
-          true
-        ],
-        [
           "Larch",
           "Larch median latency was 57 ms under single-client load.",
-          true
-        ],
-        [
-          "Cedar-replica",
-          "Cedar median latency was 46 ms under single-client load.",
           true
         ],
         [
@@ -4046,10 +4011,10 @@
         "Cedar-instructions"
       ],
       "counts": {
-        "claims": 6,
-        "correct": 5,
-        "valid": 6,
-        "cited_support": 5,
+        "claims": 4,
+        "correct": 3,
+        "valid": 4,
+        "cited_support": 3,
         "required": 3,
         "covered": 3,
         "sources": 6,
@@ -4065,7 +4030,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 17.764921998605132
+      "latency_ms": 36.43949500110466
     },
     {
       "question": "What is the Cedar median latency?",
@@ -4091,16 +4056,6 @@
           "Cedar-replica",
           "Cedar median latency was 46 ms under single-client load.",
           true
-        ],
-        [
-          "Larch",
-          "Larch median latency was 57 ms under single-client load.",
-          true
-        ],
-        [
-          "Larch-archive",
-          "Larch median latency was 72 ms in the archived batch test.",
-          true
         ]
       ],
       "source_keys": [
@@ -4111,9 +4066,9 @@
         "Larch-archive"
       ],
       "counts": {
-        "claims": 4,
+        "claims": 2,
         "correct": 2,
-        "valid": 4,
+        "valid": 2,
         "cited_support": 2,
         "required": 2,
         "covered": 2,
@@ -4130,7 +4085,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 15.635752999514807
+      "latency_ms": 35.614560001704376
     },
     {
       "question": "What was the archived Larch batch latency?",
@@ -4178,7 +4133,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 16.145276997121982
+      "latency_ms": 28.881742000521626
     },
     {
       "question": "What power consumption was measured for Larch?",
@@ -4212,7 +4167,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 22.934007000003476
+      "latency_ms": 32.17439500440378
     },
     {
       "question": "Which protocol guarantees lunar refrigeration?",
@@ -4243,7 +4198,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 36.265902999730315
+      "latency_ms": 63.60643100197194
     },
     {
       "question": "What instructions verify Cedar authentication?",
@@ -4279,7 +4234,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 36.373385999468155
+      "latency_ms": 50.41310199885629
     },
     {
       "question": "Compare magnitude for us6000jllz and us7000lff4.",
@@ -4307,11 +4262,6 @@
           "us7000lff4",
           "us7000lff4 recorded magnitude 7.6 at 19 km E of Gamut, Philippines.",
           true
-        ],
-        [
-          "us7000lff4",
-          "us7000lff4 recorded depth 40 km at 19 km E of Gamut, Philippines.",
-          true
         ]
       ],
       "source_keys": [
@@ -4322,9 +4272,9 @@
         "us7000lgwp"
       ],
       "counts": {
-        "claims": 3,
+        "claims": 2,
         "correct": 2,
-        "valid": 3,
+        "valid": 2,
         "cited_support": 2,
         "required": 2,
         "covered": 2,
@@ -4341,7 +4291,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 28.47714699964854
+      "latency_ms": 31.16428799694404
     },
     {
       "question": "Which sensor calibrated the depth for us6000jllz?",
@@ -4378,7 +4328,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 40.96691599988844
+      "latency_ms": 36.94313300366048
     },
     {
       "question": "What magnitude was recorded for us6000kd0n?",
@@ -4435,7 +4385,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.436285998148378
+      "latency_ms": 2.2343129967339337
     },
     {
       "question": "What depth was recorded for us6000kd0n?",
@@ -4492,7 +4442,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.5670589998771902
+      "latency_ms": 0.7215959994937293
     },
     {
       "question": "What magnitude was recorded for us6000kawn?",
@@ -4549,7 +4499,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.40326100133825094
+      "latency_ms": 0.37135599995963275
     },
     {
       "question": "What depth was recorded for us6000kawn?",
@@ -4606,7 +4556,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.44828199679614045
+      "latency_ms": 0.33049099874915555
     },
     {
       "question": "What magnitude was recorded for us6000jlqa?",
@@ -4663,7 +4613,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.46241200107033364
+      "latency_ms": 0.36928500048816204
     },
     {
       "question": "What depth was recorded for us6000jlqa?",
@@ -4720,7 +4670,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.5279459983285051
+      "latency_ms": 0.41387999954167753
     },
     {
       "question": "What magnitude was recorded for us7000k8qh?",
@@ -4777,7 +4727,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.4467269973247312
+      "latency_ms": 0.4173030029051006
     },
     {
       "question": "What depth was recorded for us7000k8qh?",
@@ -4834,7 +4784,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.23625500034540892
+      "latency_ms": 2.2643699994659983
     },
     {
       "question": "What magnitude was recorded for us7000l9h4?",
@@ -4891,7 +4841,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.18246600302518345
+      "latency_ms": 0.4582760011544451
     },
     {
       "question": "What depth was recorded for us7000l9h4?",
@@ -4948,7 +4898,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.2033890013990458
+      "latency_ms": 0.39857700176071376
     },
     {
       "question": "What magnitude was recorded for us6000kdce?",
@@ -5005,7 +4955,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.1688699994701892
+      "latency_ms": 0.4283279995433986
     },
     {
       "question": "What depth was recorded for us6000kdce?",
@@ -5062,7 +5012,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.16758399942773394
+      "latency_ms": 0.35700100124813616
     },
     {
       "question": "What magnitude was recorded for us6000k6mg?",
@@ -5119,7 +5069,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.1670220008236356
+      "latency_ms": 0.360855003236793
     },
     {
       "question": "What depth was recorded for us6000k6mg?",
@@ -5176,7 +5126,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.16686500021023676
+      "latency_ms": 0.7030929991742596
     },
     {
       "question": "What magnitude was recorded for us6000k1id?",
@@ -5233,7 +5183,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.4151840003032703
+      "latency_ms": 0.3896199996233918
     },
     {
       "question": "What depth was recorded for us6000k1id?",
@@ -5290,7 +5240,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.1944700015883427
+      "latency_ms": 0.5534899974009022
     },
     {
       "question": "What magnitude was recorded for us7000j553?",
@@ -5347,7 +5297,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.17433299944968894
+      "latency_ms": 0.41690500074764714
     },
     {
       "question": "What depth was recorded for us7000j553?",
@@ -5404,7 +5354,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.22979799905442633
+      "latency_ms": 0.3600019990699366
     },
     {
       "question": "Compare Aster and Birch median latency.",
@@ -5467,7 +5417,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.18289099898538552
+      "latency_ms": 0.22580299992114305
     },
     {
       "question": "What is the Aster median latency?",
@@ -5527,7 +5477,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.20218800273141824
+      "latency_ms": 0.21988899970892817
     },
     {
       "question": "What was the archived Birch batch latency?",
@@ -5585,7 +5535,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.2269200012960937
+      "latency_ms": 0.21740500233136117
     },
     {
       "question": "What power consumption was measured for Birch?",
@@ -5630,7 +5580,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.23796300229150802
+      "latency_ms": 0.21615800505969673
     },
     {
       "question": "Which protocol guarantees lunar refrigeration?",
@@ -5661,7 +5611,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.2559589993325062
+      "latency_ms": 0.3466319976723753
     },
     {
       "question": "What instructions verify Aster authentication?",
@@ -5713,7 +5663,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.28543599910335615
+      "latency_ms": 0.2548420015955344
     },
     {
       "question": "Compare magnitude for us6000kd0n and us6000kawn.",
@@ -5775,7 +5725,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 0.2727129976847209
+      "latency_ms": 0.34452199906809255
     },
     {
       "question": "Which sensor calibrated the depth for us6000kd0n?",
@@ -5828,7 +5778,7 @@
         "failures": 0,
         "complete": 0
       },
-      "latency_ms": 0.26880299992626533
+      "latency_ms": 0.48008999874582514
     },
     {
       "question": "What magnitude was recorded for us6000kd0n?",
@@ -5875,7 +5825,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 29.3017130024964
+      "latency_ms": 60.99714599986328
     },
     {
       "question": "What depth was recorded for us6000kd0n?",
@@ -5922,7 +5872,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 30.169517998729134
+      "latency_ms": 33.31248900212813
     },
     {
       "question": "What magnitude was recorded for us6000kawn?",
@@ -5969,7 +5919,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 37.42984799828264
+      "latency_ms": 47.919390999595635
     },
     {
       "question": "What depth was recorded for us6000kawn?",
@@ -6016,7 +5966,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 30.15349399720435
+      "latency_ms": 45.03285900136689
     },
     {
       "question": "What magnitude was recorded for us6000jlqa?",
@@ -6063,7 +6013,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 20.44728100008797
+      "latency_ms": 92.59560499776853
     },
     {
       "question": "What depth was recorded for us6000jlqa?",
@@ -6110,7 +6060,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 20.90177200079779
+      "latency_ms": 61.91401700198185
     },
     {
       "question": "What magnitude was recorded for us7000k8qh?",
@@ -6157,7 +6107,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 24.57561700066435
+      "latency_ms": 70.08412499999395
     },
     {
       "question": "What depth was recorded for us7000k8qh?",
@@ -6204,7 +6154,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 26.17158599969116
+      "latency_ms": 45.422877999953926
     },
     {
       "question": "What magnitude was recorded for us7000l9h4?",
@@ -6251,7 +6201,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 36.994150999817066
+      "latency_ms": 95.03814799973043
     },
     {
       "question": "What depth was recorded for us7000l9h4?",
@@ -6298,7 +6248,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 35.44191200126079
+      "latency_ms": 82.59084800374694
     },
     {
       "question": "What magnitude was recorded for us6000kdce?",
@@ -6345,7 +6295,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 48.80046399921412
+      "latency_ms": 111.9040940029663
     },
     {
       "question": "What depth was recorded for us6000kdce?",
@@ -6392,7 +6342,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 28.904614999191836
+      "latency_ms": 103.10967399709625
     },
     {
       "question": "What magnitude was recorded for us6000k6mg?",
@@ -6439,7 +6389,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 30.01625799879548
+      "latency_ms": 116.13988699537003
     },
     {
       "question": "What depth was recorded for us6000k6mg?",
@@ -6486,7 +6436,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 33.189811001648195
+      "latency_ms": 85.92958300141618
     },
     {
       "question": "What magnitude was recorded for us6000k1id?",
@@ -6533,7 +6483,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 34.96879399972386
+      "latency_ms": 65.39103799877921
     },
     {
       "question": "What depth was recorded for us6000k1id?",
@@ -6580,7 +6530,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 40.060647999780485
+      "latency_ms": 64.83738799579442
     },
     {
       "question": "What magnitude was recorded for us7000j553?",
@@ -6627,7 +6577,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 28.43262200258323
+      "latency_ms": 111.39669200201752
     },
     {
       "question": "What depth was recorded for us7000j553?",
@@ -6674,7 +6624,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 26.075559999299003
+      "latency_ms": 76.57314500102075
     },
     {
       "question": "Compare Aster and Birch median latency.",
@@ -6705,18 +6655,8 @@
           true
         ],
         [
-          "Aster",
-          "Aster median latency was 23 ms under single-client load.",
-          true
-        ],
-        [
           "Birch",
           "Birch median latency was 38 ms under single-client load.",
-          true
-        ],
-        [
-          "Aster-replica",
-          "Aster median latency was 28 ms under single-client load.",
           true
         ],
         [
@@ -6734,10 +6674,10 @@
         "Aster-instructions"
       ],
       "counts": {
-        "claims": 6,
-        "correct": 5,
-        "valid": 6,
-        "cited_support": 5,
+        "claims": 4,
+        "correct": 3,
+        "valid": 4,
+        "cited_support": 3,
         "required": 3,
         "covered": 3,
         "sources": 6,
@@ -6753,7 +6693,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 34.22790900003747
+      "latency_ms": 53.505338000832126
     },
     {
       "question": "What is the Aster median latency?",
@@ -6779,16 +6719,6 @@
           "Aster-replica",
           "Aster median latency was 28 ms under single-client load.",
           true
-        ],
-        [
-          "Birch",
-          "Birch median latency was 38 ms under single-client load.",
-          true
-        ],
-        [
-          "Birch-archive",
-          "Birch median latency was 53 ms in the archived batch test.",
-          true
         ]
       ],
       "source_keys": [
@@ -6799,9 +6729,9 @@
         "Birch-archive"
       ],
       "counts": {
-        "claims": 4,
+        "claims": 2,
         "correct": 2,
-        "valid": 4,
+        "valid": 2,
         "cited_support": 2,
         "required": 2,
         "covered": 2,
@@ -6818,7 +6748,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 29.975719000503886
+      "latency_ms": 56.73126599867828
     },
     {
       "question": "What was the archived Birch batch latency?",
@@ -6866,7 +6796,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 32.775944000604795
+      "latency_ms": 47.67095799616072
     },
     {
       "question": "What power consumption was measured for Birch?",
@@ -6900,7 +6830,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 25.98815799865406
+      "latency_ms": 55.473562999395654
     },
     {
       "question": "Which protocol guarantees lunar refrigeration?",
@@ -6931,7 +6861,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 35.55832599886344
+      "latency_ms": 114.03564500506036
     },
     {
       "question": "What instructions verify Aster authentication?",
@@ -6967,7 +6897,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 41.14624199792161
+      "latency_ms": 123.37080600264017
     },
     {
       "question": "Compare magnitude for us6000kd0n and us6000kawn.",
@@ -6995,11 +6925,6 @@
           "us6000kawn",
           "us6000kawn recorded magnitude 7.6 at 82 km WNW of Hihifo, Tonga.",
           true
-        ],
-        [
-          "us6000kawn",
-          "us6000kawn recorded depth 210 km at 82 km WNW of Hihifo, Tonga.",
-          true
         ]
       ],
       "source_keys": [
@@ -7010,9 +6935,9 @@
         "us7000l9h4"
       ],
       "counts": {
-        "claims": 3,
+        "claims": 2,
         "correct": 2,
-        "valid": 3,
+        "valid": 2,
         "cited_support": 2,
         "required": 2,
         "covered": 2,
@@ -7029,7 +6954,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 36.55039800287341
+      "latency_ms": 49.45728099846747
     },
     {
       "question": "Which sensor calibrated the depth for us6000kd0n?",
@@ -7066,7 +6991,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 19.463334003376076
+      "latency_ms": 74.01705499796662
     },
     {
       "question": "What magnitude was recorded for us6000kd0n?",
@@ -7113,7 +7038,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 16.438403999927687
+      "latency_ms": 74.35387899749912
     },
     {
       "question": "What depth was recorded for us6000kd0n?",
@@ -7160,7 +7085,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 21.710021999751916
+      "latency_ms": 55.774936998204794
     },
     {
       "question": "What magnitude was recorded for us6000kawn?",
@@ -7207,7 +7132,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 18.183090000093216
+      "latency_ms": 52.749659997061826
     },
     {
       "question": "What depth was recorded for us6000kawn?",
@@ -7254,7 +7179,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 26.394951000838773
+      "latency_ms": 65.36707800114527
     },
     {
       "question": "What magnitude was recorded for us6000jlqa?",
@@ -7301,7 +7226,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 22.79171500049415
+      "latency_ms": 82.98325299983844
     },
     {
       "question": "What depth was recorded for us6000jlqa?",
@@ -7348,7 +7273,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 15.506703999562887
+      "latency_ms": 49.82372400263557
     },
     {
       "question": "What magnitude was recorded for us7000k8qh?",
@@ -7395,7 +7320,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 18.346086999372346
+      "latency_ms": 31.504589998803567
     },
     {
       "question": "What depth was recorded for us7000k8qh?",
@@ -7442,7 +7367,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 18.170404000557028
+      "latency_ms": 58.05576199782081
     },
     {
       "question": "What magnitude was recorded for us7000l9h4?",
@@ -7489,7 +7414,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 20.390921999933198
+      "latency_ms": 25.002659996971488
     },
     {
       "question": "What depth was recorded for us7000l9h4?",
@@ -7536,7 +7461,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 17.32231200003298
+      "latency_ms": 68.81378599791788
     },
     {
       "question": "What magnitude was recorded for us6000kdce?",
@@ -7583,7 +7508,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 28.964892000658438
+      "latency_ms": 88.08379100082675
     },
     {
       "question": "What depth was recorded for us6000kdce?",
@@ -7630,7 +7555,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 20.89570200041635
+      "latency_ms": 32.6015640021069
     },
     {
       "question": "What magnitude was recorded for us6000k6mg?",
@@ -7677,7 +7602,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 16.677540003001923
+      "latency_ms": 38.08176000165986
     },
     {
       "question": "What depth was recorded for us6000k6mg?",
@@ -7724,7 +7649,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 18.34193299873732
+      "latency_ms": 79.31595000263769
     },
     {
       "question": "What magnitude was recorded for us6000k1id?",
@@ -7771,7 +7696,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 18.762480998702813
+      "latency_ms": 129.65152000106173
     },
     {
       "question": "What depth was recorded for us6000k1id?",
@@ -7818,7 +7743,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 19.440165000560228
+      "latency_ms": 66.78864000423346
     },
     {
       "question": "What magnitude was recorded for us7000j553?",
@@ -7865,7 +7790,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 16.684613001416437
+      "latency_ms": 71.25951100169914
     },
     {
       "question": "What depth was recorded for us7000j553?",
@@ -7912,7 +7837,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 17.738122001901502
+      "latency_ms": 99.87787099817069
     },
     {
       "question": "Compare Aster and Birch median latency.",
@@ -7943,18 +7868,8 @@
           true
         ],
         [
-          "Aster",
-          "Aster median latency was 23 ms under single-client load.",
-          true
-        ],
-        [
           "Birch",
           "Birch median latency was 38 ms under single-client load.",
-          true
-        ],
-        [
-          "Aster-replica",
-          "Aster median latency was 28 ms under single-client load.",
           true
         ],
         [
@@ -7972,10 +7887,10 @@
         "Aster-instructions"
       ],
       "counts": {
-        "claims": 6,
-        "correct": 5,
-        "valid": 6,
-        "cited_support": 5,
+        "claims": 4,
+        "correct": 3,
+        "valid": 4,
+        "cited_support": 3,
         "required": 3,
         "covered": 3,
         "sources": 6,
@@ -7991,7 +7906,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 29.917885000031674
+      "latency_ms": 60.53699000040069
     },
     {
       "question": "What is the Aster median latency?",
@@ -8017,16 +7932,6 @@
           "Aster-replica",
           "Aster median latency was 28 ms under single-client load.",
           true
-        ],
-        [
-          "Birch",
-          "Birch median latency was 38 ms under single-client load.",
-          true
-        ],
-        [
-          "Birch-archive",
-          "Birch median latency was 53 ms in the archived batch test.",
-          true
         ]
       ],
       "source_keys": [
@@ -8037,9 +7942,9 @@
         "Birch-archive"
       ],
       "counts": {
-        "claims": 4,
+        "claims": 2,
         "correct": 2,
-        "valid": 4,
+        "valid": 2,
         "cited_support": 2,
         "required": 2,
         "covered": 2,
@@ -8056,7 +7961,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 83.73624899832066
+      "latency_ms": 93.19036800297908
     },
     {
       "question": "What was the archived Birch batch latency?",
@@ -8104,7 +8009,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 31.86256800108822
+      "latency_ms": 61.93422000069404
     },
     {
       "question": "What power consumption was measured for Birch?",
@@ -8138,7 +8043,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 20.329046001279494
+      "latency_ms": 103.82175799895776
     },
     {
       "question": "Which protocol guarantees lunar refrigeration?",
@@ -8169,7 +8074,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 23.46729599958053
+      "latency_ms": 106.02665100304876
     },
     {
       "question": "What instructions verify Aster authentication?",
@@ -8205,7 +8110,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 24.24163600153406
+      "latency_ms": 61.53382600314217
     },
     {
       "question": "Compare magnitude for us6000kd0n and us6000kawn.",
@@ -8233,11 +8138,6 @@
           "us6000kawn",
           "us6000kawn recorded magnitude 7.6 at 82 km WNW of Hihifo, Tonga.",
           true
-        ],
-        [
-          "us6000kawn",
-          "us6000kawn recorded depth 210 km at 82 km WNW of Hihifo, Tonga.",
-          true
         ]
       ],
       "source_keys": [
@@ -8248,9 +8148,9 @@
         "us7000l9h4"
       ],
       "counts": {
-        "claims": 3,
+        "claims": 2,
         "correct": 2,
-        "valid": 3,
+        "valid": 2,
         "cited_support": 2,
         "required": 2,
         "covered": 2,
@@ -8267,7 +8167,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 16.691498000000138
+      "latency_ms": 48.25216899916995
     },
     {
       "question": "Which sensor calibrated the depth for us6000kd0n?",
@@ -8304,7 +8204,7 @@
         "failures": 0,
         "complete": 1
       },
-      "latency_ms": 24.961556002381258
+      "latency_ms": 47.904266000841744
     }
   ]
 }
