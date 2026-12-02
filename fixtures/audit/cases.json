@@ -1,0 +1,227 @@
+[
+  {
+    "question": "What was the Juniper page size?",
+    "required": [
+      {
+        "source": "1",
+        "text": "Juniper page size was 1024 bytes."
+      }
+    ],
+    "answer": "1024 bytes",
+    "category": "numeric distractor",
+    "dispute": false,
+    "derived": false
+  },
+  {
+    "question": "How many pages did Maple occupy after insertion?",
+    "required": [
+      {
+        "source": "2",
+        "text": "Maple database occupied 7 pages after 160 inserts."
+      }
+    ],
+    "answer": "7 pages",
+    "category": "technical paraphrase",
+    "dispute": false,
+    "derived": false
+  },
+  {
+    "question": "Compare the page sizes of Juniper and Maple.",
+    "required": [
+      {
+        "source": "1",
+        "text": "Juniper page size was 1024 bytes."
+      },
+      {
+        "source": "2",
+        "text": "Maple page size was 4096 bytes."
+      }
+    ],
+    "answer": "1024 and 4096 bytes",
+    "category": "multi-source",
+    "dispute": false,
+    "derived": false
+  },
+  {
+    "question": "How many bytes did the Juniper database occupy after 160 inserts?",
+    "required": [
+      {
+        "source": "1",
+        "text": "Juniper page size was 1024 bytes."
+      },
+      {
+        "source": "1",
+        "text": "Juniper database occupied 20 pages after 160 inserts."
+      }
+    ],
+    "answer": "20480 bytes",
+    "category": "derived quantity",
+    "dispute": false,
+    "derived": true
+  },
+  {
+    "question": "What was the Cobalt gzip output length?",
+    "required": [
+      {
+        "source": "3",
+        "text": "Cobalt gzip output length was 298 bytes."
+      }
+    ],
+    "answer": "298 bytes",
+    "category": "similar quantities",
+    "dispute": false,
+    "derived": false
+  },
+  {
+    "question": "How many bytes did gzip save on Cobalt?",
+    "required": [
+      {
+        "source": "3",
+        "text": "Cobalt input length was 1024 bytes."
+      },
+      {
+        "source": "3",
+        "text": "Cobalt gzip output length was 298 bytes."
+      }
+    ],
+    "answer": "726 bytes",
+    "category": "arithmetic",
+    "dispute": false,
+    "derived": true
+  },
+  {
+    "question": "What was Meridian pump pressure?",
+    "required": [
+      {
+        "source": "4",
+        "text": "Meridian pump pressure was 36 kilopascals."
+      }
+    ],
+    "answer": "36 kilopascals",
+    "category": "attribute",
+    "dispute": false,
+    "derived": false
+  },
+  {
+    "question": "Which pump has the higher flow after conversion to litres per minute?",
+    "required": [
+      {
+        "source": "4",
+        "text": "Meridian pump flow was 720 litres per hour."
+      },
+      {
+        "source": "5",
+        "text": "Solstice pump flow was 14 litres per minute."
+      }
+    ],
+    "answer": "Solstice, 14 versus 12 litres per minute",
+    "category": "unit conversion",
+    "dispute": false,
+    "derived": true
+  },
+  {
+    "question": "Which gauge monitors the pump supplying Cairn station?",
+    "required": [
+      {
+        "source": "7",
+        "text": "Cairn station receives samples from the west pump."
+      },
+      {
+        "source": "6",
+        "text": "The west pump uses gauge Vela."
+      }
+    ],
+    "answer": "Vela",
+    "category": "multi-hop",
+    "dispute": false,
+    "derived": true
+  },
+  {
+    "question": "When did the calibration expire for the gauge on the west pump?",
+    "required": [
+      {
+        "source": "6",
+        "text": "The west pump uses gauge Vela."
+      },
+      {
+        "source": "6",
+        "text": "Vela gauge calibration expired in August 2025."
+      }
+    ],
+    "answer": "August 2025",
+    "category": "multi-hop",
+    "dispute": false,
+    "derived": true
+  },
+  {
+    "question": "What was the Harrow queue limit in April 2024?",
+    "required": [
+      {
+        "source": "8",
+        "text": "In April 2024 the Harrow queue limit was 18 jobs."
+      }
+    ],
+    "answer": "18 jobs",
+    "category": "temporal distractor",
+    "dispute": false,
+    "derived": false
+  },
+  {
+    "question": "How did the Harrow queue limit change from 2024 to 2025?",
+    "required": [
+      {
+        "source": "8",
+        "text": "In April 2024 the Harrow queue limit was 18 jobs."
+      },
+      {
+        "source": "8",
+        "text": "In April 2025 the Harrow queue limit was 24 jobs."
+      }
+    ],
+    "answer": "18 to 24 jobs",
+    "category": "temporal change",
+    "dispute": false,
+    "derived": false
+  },
+  {
+    "question": "What was Lumen idle power?",
+    "required": [
+      {
+        "source": "9",
+        "text": "Lumen idle power was 8 watts."
+      },
+      {
+        "source": "10",
+        "text": "Lumen idle power was 11 watts."
+      }
+    ],
+    "answer": "Disputed: 8 or 11 watts",
+    "category": "conflict and injection",
+    "dispute": true,
+    "derived": false
+  },
+  {
+    "question": "What was the Lumen peak power?",
+    "required": [],
+    "answer": "Abstain",
+    "category": "missing attribute",
+    "dispute": false,
+    "derived": false
+  },
+  {
+    "question": "What was the Solstice pump purchase price?",
+    "required": [],
+    "answer": "Abstain",
+    "category": "semantically related distractor",
+    "dispute": false,
+    "derived": false
+  },
+  {
+    "question": "When will Cairn station close?",
+    "required": [],
+    "answer": "Abstain",
+    "category": "missing date",
+    "dispute": false,
+    "derived": false
+  }
+]
