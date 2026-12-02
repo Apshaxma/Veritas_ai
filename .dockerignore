@@ -1,0 +1,14 @@
+*
+!pyproject.toml
+!uv.lock
+!app.py
+!main.py
+!veritas/
+!veritas/*.py
+!fixtures/
+!fixtures/*.json
+!assets/
+!assets/*.css
+!assets/*.js
+!assets/*.html
+!assets/logo.svg

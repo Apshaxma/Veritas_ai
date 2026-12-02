@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Veritas AI · Research workspace</title>
+    <link rel="icon" href="/assets/logo.svg" />
+    <link rel="stylesheet" href="/assets/style.css" />
+    <script defer src="/assets/workspace.js"></script>
+  </head>
+  <body>
+    <aside>
+      <div class="brand"><img src="/assets/logo.svg" alt="" />Veritas AI</div>
+      <nav aria-label="Workspace sections">
+        <button data-tab="workspace">Research workspace</button
+        ><button data-tab="sources">Source explorer</button
+        ><button data-tab="evidence">Evidence ledger</button
+        ><button data-tab="report">Research report</button
+        ><button data-tab="evaluation">Evaluation</button>
+      </nav>
+      <div class="local">● &nbsp; Local workspace</div>
+    </aside>
+    <main>
+      <header>
+        <span>Research console</span
+        ><label
+          >Session
+          <select id="history">
+            <option value="">New research</option>
+          </select></label
+        >
+      </header>
+      <h1 id="title">Research workspace</h1>
+      <p id="status" role="status">Ready to plan</p>
+      <section id="workspace">
+        <form id="create">
+          <h2>Research question</h2>
+          <textarea
+            id="question"
+            aria-label="Research question"
+            required
+            maxlength="400"
+          >
+What magnitude was recorded for us6000jllz?</textarea
+          >
+          <div class="grid">
+            <label
+              >Investigation<select id="investigation">
+                <option value="factual">Factual question</option>
+                <option value="comparison">Comparison</option>
+                <option value="technical">Technical research</option>
+                <option value="academic">Academic investigation</option>
+              </select></label
+            >
+            <label
+              >Follow-up rounds<select id="rounds">
+                <option value="0">None</option>
+                <option value="1">One if evidence is missing</option>
+              </select></label
+            >
+            <label
+              >Search provider<select id="search">
+                <option value="recorded">Recorded sources</option>
+                <option value="tavily">Tavily · hosted</option>
+              </select></label
+            ><label
+              >Planning model<select id="model">
+                <option value="offline">Offline planner</option>
+                <option value="gemini">Gemini · hosted</option>
+                <option value="ollama">Local Ollama</option>
+              </select></label
+            ><label
+              >Search limit<input
+                type="number"
+                id="budget"
+                min="1"
+                max="8"
+                value="4"
+                required /></label
+            ><label
+              >Research scope<input
+                id="scope"
+                value="Recorded catalog"
+                required
+            /></label>
+          </div>
+          <button class="primary">Create research plan</button>
+        </form>
+        <article id="planbox" hidden>
+          <h2>Research plan</h2>
+          <label>Objective<input id="objective" /></label
+          ><label
+            >Subquestions · one per line<textarea id="subs"></textarea></label
+          ><label
+            >Search queries · one per line<textarea id="queries"></textarea>
+          </label>
+          <details>
+            <summary>Evidence requirements and constraints</summary>
+            <label
+              >Source requirements<textarea id="requirements"></textarea></label
+            ><label>Expected evidence<textarea id="expected"></textarea></label
+            ><label>Constraints<textarea id="constraints"></textarea></label>
+          </details>
+          <div class="actions">
+            <button class="primary" id="execute">Approve and run</button
+            ><button id="cancel">Cancel run</button
+            ><button id="delete">Delete session</button>
+          </div>
+        </article>
+        <div id="metrics" class="metrics"></div>
+      </section>
+      <section id="detail" hidden></section>
+    </main>
+  </body>
+</html>

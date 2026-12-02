@@ -17,3 +17,7 @@ Known Google and Tavily key signatures across every reachable revision at intake
 - [ ] Revoke both exposed keys in their provider consoles. Review usage, billing and audit logs.
 - [ ] Replace any reused values in Streamlit secrets, CI and local environments. Restrict replacement keys and test privately.
 - [ ] Confirm revocation and publication rights before enabling publication. Existing clones and history retain exposure. History cleanup needs separate approval.
+
+The original README linked a Streamlit deployment. No tracked Streamlit secrets file or deployment manifest appeared in the baseline tree. The contents of the remote deployment environment are unknown. Check the Streamlit dashboard and provider usage histories directly. Remove obsolete deployment references or credentials after review.
+
+A stock Gitleaks history scan identified the Google-key addition in a1bc6d4. The supplementary provider-pattern scan also found the Tavily key across the nine revisions above. The historical finding is expected until the owner separately decides on history handling. A clean current-tree scan only addresses the current checkout.
