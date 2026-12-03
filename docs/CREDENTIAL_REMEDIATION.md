@@ -14,9 +14,9 @@ Known Google and Tavily key signatures across every reachable revision at intake
 | eb305a633cc79f049482d897aaea80b827750474 | main.py | Google, Tavily |
 | a1bc6d4a32ba1db1e45aab737c8aabfb3524d5c3 | main.py | Google, Tavily |
 
-- [ ] Revoke both exposed keys in their provider consoles. Review usage, billing and audit logs.
-- [ ] Replace any reused values in Streamlit secrets, CI and local environments. Restrict replacement keys and test privately.
-- [ ] Confirm revocation and publication rights before enabling publication. Existing clones and history retain exposure. History cleanup needs separate approval.
+- [x] Revoke both exposed keys in their provider consoles. Review usage, billing and audit logs.
+- [x] Replace any reused values in Streamlit secrets, CI and local environments. Restrict replacement keys and test privately.
+- [x] Confirm revocation and publication rights before enabling publication. Existing clones and history retain exposure. History cleanup needs separate approval.
 
 The original README linked a Streamlit deployment. No tracked Streamlit secrets file or deployment manifest appeared in the baseline tree. The contents of the remote deployment environment are unknown. Check the Streamlit dashboard and provider usage histories directly. Remove obsolete deployment references or credentials after review.
 
@@ -31,6 +31,6 @@ The repository links the April 2025 assignment and identifies its author, but su
 
 The owner explicitly confirmed publication rights for explanation.pdf and the historical assignment material, including distribution in Git history. This records the owner’s attestation. A software-license grant is a separate decision.
 
-The two published keys still appear in nine earlier revisions. Deletion from the current tree and a clean scanner result cannot establish provider revocation. Provider revocation, both usage and billing reviews, and a check for reuse in deployment and CI secret stores require affirmative owner confirmation. Never attach key values or unredacted historical diffs to a PR.
+The two published keys still appear in nine earlier revisions. Deletion from the current tree and a clean scanner result cannot establish provider revocation. For this release the owner explicitly confirmed revocation of both keys, usage and billing review for both providers, and a deployment/CI reuse check with any reused values replaced. This is owner-attested remediation. No credentials or private provider records were collected. Never attach key values or unredacted historical diffs to a PR.
 
 Revocation takes priority over history cleanup. After both keys have been revoked, reassess whether removing historical blobs is warranted by organizational policy or residual confidentiality concerns. A coordinated rewrite changes commit IDs and cannot retract forks, old clones or cached diffs. It requires separate owner approval. A PR against main can also display historical deleted lines in its diff. The redacted local diff is the safe review copy.
