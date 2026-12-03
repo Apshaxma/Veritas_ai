@@ -1,6 +1,6 @@
 ![Veritas AI · Evidence-grounded research workspace](assets/banner.svg)
 
-[![Offline research checks](https://github.com/Apshaxma/deep_research_ai/actions/workflows/ci.yml/badge.svg?branch=codex%2Findependent-audit&event=push)](https://github.com/Apshaxma/deep_research_ai/actions/runs/46939125889) [![Local test suite · 32 passed](https://img.shields.io/badge/local_tests-32_passed-34796f)](tests/) ![Python 3.11–3.13](https://img.shields.io/badge/Python-3.11%E2%80%933.13-465793) ![LangGraph](https://img.shields.io/badge/orchestration-LangGraph-604f9c) ![FastAPI](https://img.shields.io/badge/API-FastAPI-34796f) ![SQLite](https://img.shields.io/badge/storage-SQLite-38445f)
+[![Offline research checks](https://github.com/Apshaxma/Veritas_ai/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://github.com/Apshaxma/Veritas_ai/actions/workflows/ci.yml?query=branch%3Amain) [![Local test suite · 32 passed](https://img.shields.io/badge/local_tests-32_passed-34796f)](tests/) ![Python 3.11–3.13](https://img.shields.io/badge/Python-3.11%E2%80%933.13-465793) ![LangGraph](https://img.shields.io/badge/orchestration-LangGraph-604f9c) ![FastAPI](https://img.shields.io/badge/API-FastAPI-34796f) ![SQLite](https://img.shields.io/badge/storage-SQLite-38445f)
 
 **Veritas AI is a supervised, local research workflow engineering prototype.** Review a plan, approve its search budget, then trace each finding to a captured passage and its character offsets. The credential-free demo uses recorded public catalog data and labelled synthetic notes.
 
@@ -77,7 +77,7 @@ docker build -t veritas-local .
 docker run --rm -p 127.0.0.1:8000:8000 -v veritas-data:/data veritas-local
 ```
 
-Use one worker on a trusted machine. This is a supervised local application with plaintext SQLite storage. Local tests and the Docker smoke test passed. GitHub Actions passed on the release-preparation branch. [Verified hosted run](https://github.com/Apshaxma/deep_research_ai/actions/runs/46939125889). [Workflow](.github/workflows/ci.yml) · [Security review](docs/SECURITY_REVIEW.md)
+Use one worker on a trusted machine. This is a supervised local application with plaintext SQLite storage. Local tests and the Docker smoke test passed. GitHub Actions passed on the release-preparation branch. [Verified hosted run](https://github.com/Apshaxma/Veritas_ai/actions/runs/46939125889). [Workflow](.github/workflows/ci.yml) · [Security review](docs/SECURITY_REVIEW.md)
 
 ### Repository map
 | Path | Contents |
@@ -95,4 +95,4 @@ Use one worker on a trusted machine. This is a supervised local application with
 - [Demo](docs/DEMO_GUIDE.md) · [Learning guide](docs/LEARNING_GUIDE.md) · [Interview questions](docs/INTERVIEW_PREPARATION.md)
 - [Known limitations](docs/KNOWN_LIMITATIONS.md) · [Credential remediation](docs/CREDENTIAL_REMEDIATION.md) · [Release readiness](docs/RELEASE_READINESS.md) · [Contributing](CONTRIBUTING.md)
 
-Codex substantially assisted the implementation, tests, labels, measurements and documentation. The repository owner retains responsibility for review and presentation. The owner confirmed publication rights for the assignment PDF and historical assignment material, including in Git history. The owner confirmed both key revocations, both usage and billing reviews, and deployment/CI checks with replacement of any reused credentials. The branch is open for review in [draft PR #1](https://github.com/Apshaxma/deep_research_ai/pull/1). The historical README asserted MIT licensing, but this tree contains no license file or confirmed MIT grant. [AI assistance disclosure](docs/AI_ASSISTANCE.md)
+Codex substantially assisted the implementation, tests, labels, measurements and documentation. The repository owner retains responsibility for review and presentation. The owner confirmed publication rights for the assignment PDF and historical assignment material, including in Git history. The owner confirmed both key revocations, both usage and billing reviews, and deployment/CI checks with replacement of any reused credentials. The historical README asserted MIT licensing, but this tree contains no license file or confirmed MIT grant. [AI assistance disclosure](docs/AI_ASSISTANCE.md)
